@@ -278,5 +278,39 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-11-30-photos-equipe",
+  "titre": "Photos du bureau dans « L'équipe » (Jean-Marc, Christian, Dolorès, Maryse)",
+  "ops": [
+   {
+    "col": "equipe",
+    "id": "jean-marc-tedone",
+    "data": {
+     "photoId": "images/equipe-jean-marc-tedone.jpg"
+    }
+   },
+   {
+    "col": "equipe",
+    "id": "ybrkuv3c06gnhetr1k6d",
+    "data": {
+     "photoId": "images/equipe-dolores-aime.jpg"
+    }
+   },
+   {
+    "col": "equipe",
+    "id": "4gqhyjjwm5tp5ho13pk4",
+    "data": {
+     "photoId": "images/equipe-maryse-piat.jpg"
+    }
+   },
+   {
+    "col": "equipe",
+    "id": "christian-berthouze",
+    "data": {
+     "photoId": "images/equipe-christian-berthouze.jpg"
+    }
+   }
+  ]
  }
 ]
