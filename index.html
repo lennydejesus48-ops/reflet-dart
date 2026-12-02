@@ -1512,7 +1512,7 @@ auth.onAuthStateChanged(async (u) => {
   }
   const verifie = !!u && u.emailVerified;
   peutGerer = verifie && u.email.toLowerCase() === ADMIN_EMAIL;
-  if (verifie) { // un admin peut aussi être relié à une fiche d'artiste
+  if (verifie && !peutGerer) {
     try {
       const lien = await db.collection("liens").doc(u.email.toLowerCase()).get();
       if (lien.exists) monArtisteId = lien.data().artisteId;
