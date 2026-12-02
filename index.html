@@ -820,7 +820,8 @@ const $ = (id) => document.getElementById(id);
 let db = null, peutGerer = false;
 let utilisateur = null, monArtisteId = null; // compte connecté et fiche reliée (artiste)
 let mesLikes = new Set(), arretLikes = null;    // artistes likés par le compte connecté
-let artistes = [], actus = [];
+let artistes = [], actus = [], actusBrutes = [];
+const trierActus = (l) => l.sort((a, b) => (b.debut || "").localeCompare(a.debut || "")); // la plus récente en premier
 let filtreActif = "Toutes", toutesLesActus = false;
 
 $("annee").textContent = new Date().getFullYear();
@@ -1741,6 +1742,7 @@ function rafraichirSuperposition() {
   if (!majsChargees) return;
   if (artistesBruts.length) { artistes = superposer("artistes", artistesBruts).sort((a, b) => a.nom.localeCompare(b.nom, "fr")); afficherFiltres(); afficherArtistes(); }
   equipe = superposer("equipe", equipeBrute).sort((a, b) => (a.ordre || 0) - (b.ordre || 0)); afficherEquipe();
+  actus = trierActus(superposer("actualites", actusBrutes)); afficherActus();
   opsNonAppliquees("textes").forEach((op) => document.querySelectorAll(`[data-texte="${op.id}"]`).forEach((e) => { if (e !== document.activeElement) e.textContent = op.data.valeur; }));
 }
 async function verifierMisesAJour() {
@@ -1819,7 +1821,8 @@ function demarrer() {
   }, () => { clearTimeout(minuteur); messageErreur($("grille"), "Oups", "La galerie n'a pas pu être chargée."); });
 
   db.collection("actualites").orderBy("debut", "desc").onSnapshot((snap) => {
-    actus = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    actusBrutes = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
+    actus = trierActus(superposer("actualites", actusBrutes));
     afficherActus();
   }, () => messageErreur($("liste-actus"), "Oups", "Les actualités n'ont pas pu être chargées."));
 

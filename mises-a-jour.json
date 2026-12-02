@@ -344,5 +344,22 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-02-actu-sollies",
+  "titre": "Actualité : vernissage au Château de Solliès-Pont (30 octobre 2026)",
+  "ops": [
+   {
+    "col": "actualites",
+    "id": "2026-10-30-vernissage-sollies-pont",
+    "data": {
+     "titre": "Vernissage au Château de Solliès-Pont",
+     "debut": "2026-10-30",
+     "fin": "2026-10-30",
+     "texte": "Une très belle soirée de vernissage au Château de Solliès-Pont, placée sous le signe de l'art, de la créativité et du partage, dans un cadre exceptionnel. Merci à tous les artistes et visiteurs présents !",
+     "photoId": "images/actu-vernissage-sollies-pont.jpg"
+    }
+   }
+  ]
  }
 ]
