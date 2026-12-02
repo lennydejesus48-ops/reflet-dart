@@ -361,5 +361,119 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-02-actus-facebook",
+  "titre": "Actualités 2026 tirées de la page Facebook (10 expositions)",
+  "ops": [
+   {
+    "col": "actualites",
+    "id": "2026-10-30-vernissage-sollies-pont",
+    "data": {
+     "titre": "Reflets d'Art au Château de Solliès-Pont",
+     "debut": "2026-10-29",
+     "fin": "2026-11-08",
+     "texte": "Seize artistes de l'association ont exposé au Château de Solliès-Pont (1, rue République), en partenariat avec l'Office culturel et la municipalité : dessin, peinture, photographie, sculpture et arts du verre. Le vernissage du vendredi 30 octobre, en présence de Stéphanie Bovero, adjointe à la culture, et de Véronique Baccino, conseillère départementale, a été une belle réussite. Exposition ouverte tous les jours de 10 h à 12 h et de 14 h à 17 h.",
+     "photoId": "images/actu-vernissage-sollies-pont.jpg"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-10-22-la-farlede",
+    "data": {
+     "titre": "Expo à La Farlède – Espace La Capelle",
+     "debut": "2026-10-22",
+     "fin": "2026-10-25",
+     "texte": "Peintures, sculptures et créations des artistes de l'association à l'Espace associatif et culturel La Capelle. Vernissage le vendredi 23 octobre à 18 h, et conférence « La place de l'art dans la société » le samedi 24 octobre à 10 h 30 à la médiathèque Eurêka. Ouvert le jeudi de 14 h à 18 h, puis du vendredi au dimanche de 10 h à 18 h. Entrée libre et gratuite.",
+     "photoId": "images/actu-la-farlede.jpg"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-09-23-gemenos",
+    "data": {
+     "titre": "Exposition au Lavoir de Gémenos",
+     "debut": "2026-09-23",
+     "fin": "2026-09-27",
+     "texte": "L'équipe Reflets d'Art au complet a accueilli les visiteurs dans le très beau Lavoir de Gémenos.",
+     "photoId": "images/actu-gemenos-septembre.jpg"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "casino-hyeres-2026",
+    "data": {
+     "titre": "15e Salon d'Art au Forum du Casino de Hyères",
+     "texte": "Peintres, sculpteurs, photographes et créateurs réunis au Forum du Casino de Hyères-les-Palmiers pour le 15e Salon d'Art sous l'égide de Reflets d'Art, avec le sculpteur Grégory Poussier en invité d'honneur. Entrée libre et gratuite de 10 h à 19 h (18 h le dimanche).",
+     "photoId": "images/actu-hyeres.jpg"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-06-01-le-castellet",
+    "data": {
+     "titre": "Exposition au Castellet – Salle des Gardes",
+     "debut": "2026-06-01",
+     "fin": "2026-06-07",
+     "texte": "Exposition sous l'égide de Reflets d'Art à la Salle des Gardes, place du Champ de Bataille, au Castellet. Ouvert de 10 h à 18 h, entrée libre et gratuite.",
+     "photoId": "images/actu-castellet.jpg"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-05-22-puget-ville",
+    "data": {
+     "titre": "Exposition de peinture à Puget-Ville",
+     "debut": "2026-05-22",
+     "fin": "2026-05-24",
+     "texte": "La commune de Puget-Ville, en partenariat avec l'association, a accueilli une exposition de peinture à la salle Jean Latour, de 10 h à 18 h. Trois jours d'échanges dans la bonne humeur !",
+     "photoId": "images/actu-puget-ville.jpg"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-04-07-carqueiranne",
+    "data": {
+     "titre": "« Reflets d'émotions » à Carqueiranne",
+     "debut": "2026-04-07",
+     "fin": "2026-04-18",
+     "texte": "Exposition de peinture proposée par la Ville de Carqueiranne et La Galerie (22, avenue Jean Jaurès). Ouvert du lundi au vendredi de 10 h à 12 h et de 15 h à 18 h, et le samedi de 10 h à 12 h. Entrée libre.",
+     "photoId": "images/actu-carqueiranne.jpg"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-03-26-gemenos",
+    "data": {
+     "titre": "Exposition au Lavoir de Gémenos",
+     "debut": "2026-03-26",
+     "fin": "2026-03-29",
+     "texte": "Peintres, sculpteurs et photographes de Reflets d'Art exposés au Lavoir de Gémenos, de 10 h à 17 h 30.",
+     "photoId": "images/actu-gemenos-mars.jpg"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-02-26-saint-tropez",
+    "data": {
+     "titre": "Exposition au Lavoir Vasserot à Saint-Tropez",
+     "debut": "2026-02-26",
+     "fin": "2026-03-04",
+     "texte": "Exposition sous l'égide de Reflets d'Art au Lavoir Vasserot (rue Joseph Quaranta), avec Pascal Clery (sculpteur), Josie Karsenti, Karine Locke et Chantal Roy (peintres) et Laure Ronceret (photographe). Ouvert de 10 h à 18 h, entrée libre et gratuite.",
+     "photoId": "images/actu-saint-tropez.jpg"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-01-24-sanary",
+    "data": {
+     "titre": "Salon d'art « Reflets de vie » à Sanary-sur-Mer",
+     "debut": "2026-01-24",
+     "fin": "2026-02-15",
+     "texte": "La Ville de Sanary-sur-Mer et l'association ont présenté le salon d'art « Reflets de vie » à l'Espace Saint-Nazaire (8, rue Joseph Courrau). Ouvert du mardi au dimanche, de 10 h à 12 h 30 et de 14 h à 18 h 30.",
+     "photoId": "images/actu-sanary.jpg"
+    }
+   }
+  ]
  }
 ]
