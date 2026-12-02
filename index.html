@@ -1635,10 +1635,7 @@ async function ouvrirEspace() {
       z.append(el("h3", "", "Mes likes"), el("p", "compteur", String(likes.size)));
       z.appendChild(listeItems("Qui m'a liké", likes.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), (l) => el("div", "item", `${l.email} · ${dateCourte(l.date)}`)));
       z.appendChild(listeItems("Mes messages", msgs.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), itemMessage));
-    }
-    // Un admin peut aussi être relié à une fiche : il voit alors les deux parties
-    if (peutGerer) {
-      z.appendChild(el("h3", "", "Administration"));
+    } else if (peutGerer) {
       // Demandes envoyées avec le formulaire « Nous écrire »
       try {
         const dem = await db.collection("demandes").get();
@@ -1653,8 +1650,7 @@ async function ouvrirEspace() {
       const [likes, msgs] = await Promise.all([db.collection("likes").get(), db.collection("messages").get()]);
       z.append(el("h3", "", "Likes sur tout le site"), el("p", "compteur", String(likes.size)));
       z.appendChild(listeItems("Tous les messages", msgs.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), itemMessage));
-    }
-    if (!monArtisteId && !peutGerer) {
+    } else {
       const msgs = await db.collection("messages").where("uid", "==", utilisateur.uid).get();
       z.appendChild(listeItems("Messages que j'ai envoyés", msgs.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), itemMessage));
     }
