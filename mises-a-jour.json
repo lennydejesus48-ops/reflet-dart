@@ -475,5 +475,381 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-03-fiches-jm",
+  "titre": "Fiches artistes envoyées par Jean-Marc (15 fiches, dont 2 nouvelles : Chantal Cesana et Jane Trapani)",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "elisabeth-siri",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/elisabeth-siri-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/elisabeth-siri-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/elisabeth-siri-f3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "isabelle-le-bas",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/isabelle-le-bas-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/isabelle-le-bas-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/isabelle-le-bas-f3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "judit-stowe",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/judit-stowe-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/judit-stowe-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/judit-stowe-f3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "linda-gourbdji-cazivassilio",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/linda-gourbdji-cazivassilio-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/linda-gourbdji-cazivassilio-f2.jpg",
+       "titre": ""
+      }
+     ],
+     "photoId": "images/linda-gourbdji-cazivassilio-portrait.jpg"
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "patricia-klotz",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/patricia-klotz-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/patricia-klotz-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/patricia-klotz-f3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/patricia-klotz-f4.jpg",
+       "titre": ""
+      }
+     ],
+     "bio": "Attirée par les sculptures, j'ai réalisé mon envie de travailler la terre après avoir pris des cours.\nLes visages me passionnent : j'ai fait un stage à Bordeaux sur les visages intuitifs, puis je me réalise dans un atelier à Tamaris.\nPlusieurs expositions :\n- à la salle Tholosan en mars 2024 et 2025 ;\n- avec Reflets d'Art à Sanary, salle Saint-Nazaire, en janvier 2025 ;\n- à la cave de la Roque en décembre 2021."
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "alain-fascio",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/alain-fascio-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-fascio-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-fascio-f3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-fascio-f4.jpg",
+       "titre": ""
+      }
+     ],
+     "bio": "Sculpteur sur métal."
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "francoise-berthouze",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/francoise-berthouze-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/francoise-berthouze-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/francoise-berthouze-f3.jpg",
+       "titre": ""
+      }
+     ],
+     "discipline": "Peinture sur porcelaine",
+     "bio": "J'ai commencé à peindre sur porcelaine il y a environ 35 ans, lorsque les enfants sont partis poursuivre leurs études.\nUn déclic s'est produit dans un salon d'art, séduite par la beauté et la délicatesse de la porcelaine. Je me suis lancée avec enthousiasme dans cet art et me suis perfectionnée lors de stages avec des professionnels de tous pays.\nLa peinture sur porcelaine exige créativité, minutie et patience.\nAprès plusieurs cuissons, l'ouverture du four est toujours le moment de vérité : déception ou enchantement !"
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "chantal-cesana",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/chantal-cesana-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/chantal-cesana-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/chantal-cesana-f3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/chantal-cesana-f4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/chantal-cesana-f5.jpg",
+       "titre": ""
+      }
+     ],
+     "nom": "Chantal Cesana",
+     "discipline": "Arts décoratifs",
+     "accroche": "« Mes chouettes idées »",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "bio": "« Mes chouettes idées »\nAncienne secrétaire d'une mutuelle médicale, je me suis intéressée, à la retraite, aux petits objets anciens.\nJe leur donne une nouvelle vie : restauration, nouveau décor, le tout recouvert de résine.\nJ'ai découvert une passion !",
+     "creeLe": 1796313000000
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "natalie-armando",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/natalie-armando-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/natalie-armando-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/natalie-armando-f3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/natalie-armando-f4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "georges-hassold",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/georges-hassold-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/georges-hassold-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/georges-hassold-f3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "melanie-mattei",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/melanie-mattei-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/melanie-mattei-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/melanie-mattei-f3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/melanie-mattei-f4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/melanie-mattei-f5.jpg",
+       "titre": ""
+      }
+     ],
+     "bio": "Artiste contemporaine autodidacte, je cultive depuis quatre ans ma passion pour le dessin, du réalisme au graphite à l'exploration de la couleur.\nMon hypersensibilité nourrit mon univers artistique, dans lequel la matière donne forme à mes émotions.\nArtiste de mon temps, j'intègre l'intelligence artificielle à mon processus créatif comme une source d'inspiration et un espace de liberté.\nÀ travers la maîtrise du dessin traditionnel et l'ouverture aux nouvelles technologies, je choisis d'évoluer, d'explorer et de repousser mes limites."
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "denis-trapani",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/denis-trapani-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/denis-trapani-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/denis-trapani-f3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/denis-trapani-f4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "jane-trapani",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/jane-trapani-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/jane-trapani-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/jane-trapani-f3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/jane-trapani-f4.jpg",
+       "titre": ""
+      }
+     ],
+     "nom": "Jane Trapani",
+     "discipline": "Mosaïque",
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "bio": "Je pratique la mosaïque depuis de nombreuses années, et j'ai toujours été passionnée par cet art, que je recherche instinctivement lors de mes voyages (Italie, Turquie, Sicile, Espagne et bien sûr la France). Mes créations sont très personnelles et naissent de mon imagination. Cela me permet d'associer différents matériaux dans mes compositions.\nJ'ai participé pendant de nombreuses années à plusieurs expositions (Kiwanis, Femin'Art), dont certaines à la demande de communes (Solliès-Toucas, Solliès-Pont, Cuers, Le Pradet…). J'ai également participé plusieurs fois, avec mon époux Denis Trapani, aquarelliste, à des expositions personnelles.",
+     "creeLe": 1796313000001
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "anne-dunaux",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/anne-dunaux-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/anne-dunaux-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/anne-dunaux-f3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/anne-dunaux-f4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dominique-archer-magnani",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/dominique-archer-magnani-f1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dominique-archer-magnani-f2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dominique-archer-magnani-f3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dominique-archer-magnani-f4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   }
+  ]
  }
 ]
