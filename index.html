@@ -822,6 +822,20 @@ let utilisateur = null, monArtisteId = null; // compte connecté et fiche relié
 let mesLikes = new Set(), arretLikes = null;    // artistes likés par le compte connecté
 let artistes = [], actus = [], actusBrutes = [];
 const trierActus = (l) => l.sort((a, b) => (b.debut || "").localeCompare(a.debut || "")); // la plus récente en premier
+// Les noms sont saisis « Prénom Nom » : on les affiche « Nom Prénom » et on range par nom de famille.
+function decouperNom(nom) {
+  const m = (nom || "").trim().match(/^(.*?)\s*(\(.*\))?$/);
+  const base = m[1], extra = m[2] || "";
+  const mots = base.split(/\s+/).filter(Boolean);
+  if (mots.length < 2) return { prenom: "", famille: base, extra }; // pseudonyme en un seul mot
+  let i = 1;
+  while (i < mots.length - 1 && /^[A-Z]\.$/.test(mots[i])) i++; // une initiale (« A. ») reste avec le prénom
+  return { prenom: mots.slice(0, i).join(" "), famille: mots.slice(i).join(" "), extra };
+}
+const nomAffiche = (nom) => { const d = decouperNom(nom); return [d.famille, d.prenom, d.extra].filter(Boolean).join(" "); };
+const cleTri = (nom) => { const d = decouperNom(nom); return d.famille.replace(/^(de|du|des|d')\s*/, "") + " " + d.prenom; };
+const trierArtistes = (l) => l.sort((a, b) => cleTri(a.nom).localeCompare(cleTri(b.nom), "fr", { sensitivity: "base" }));
+
 let filtreActif = "Toutes", toutesLesActus = false;
 
 $("annee").textContent = new Date().getFullYear();
@@ -1015,7 +1029,7 @@ function afficherArtistes() {
     const disc = el("span", "discipline", a.discipline);
     disc.style.color = couleur;
     disc.style.filter = "brightness(.8)";
-    const titre = el("h3", "", a.nom);
+    const titre = el("h3", "", nomAffiche(a.nom));
     if (mesLikes.has(a.id)) { const c = el("span", "coeur-carte", "♥"); c.title = "Dans vos favoris"; titre.appendChild(c); }
     tete.append(titre, disc);
 
@@ -1070,7 +1084,7 @@ function ouvrirFiche(a) {
 
   const texte = el("div", "fiche-texte");
   const disc = el("p", "surtitre", a.discipline);
-  texte.append(disc, el("h2", "", a.nom), el("p", "ville", a.ville ? a.ville : ""));
+  texte.append(disc, el("h2", "", nomAffiche(a.nom)), el("p", "ville", a.ville ? a.ville : ""));
   if (a.accroche) { const acc = el("p", "", a.accroche); acc.style.cssText = "font-family:var(--serif);font-size:1.3rem;font-style:italic;margin-top:18px"; texte.appendChild(acc); }
   texte.appendChild(el("p", "bio", a.bio || "Présentation à venir."));
   texte.appendChild(blocContacts(a));
@@ -1615,7 +1629,7 @@ async function ouvrirEspace() {
   const zf = el("div", "liste-favoris");
   if (!favoris.length) zf.appendChild(el("p", "aide", "Aucun pour l'instant : cliquez sur « ♡ J'aime » dans la fiche d'un artiste."));
   favoris.forEach((x) => {
-    const b = el("button", "btn btn-contour btn-petit", "♥ " + x.nom);
+    const b = el("button", "btn btn-contour btn-petit", "♥ " + nomAffiche(x.nom));
     b.addEventListener("click", () => { fermer("modal-espace"); ouvrirFiche(x); });
     zf.appendChild(b);
   });
@@ -1740,7 +1754,7 @@ function majTexte(id) {
 }
 function rafraichirSuperposition() {
   if (!majsChargees) return;
-  if (artistesBruts.length) { artistes = superposer("artistes", artistesBruts).sort((a, b) => a.nom.localeCompare(b.nom, "fr")); afficherFiltres(); afficherArtistes(); }
+  if (artistesBruts.length) { artistes = trierArtistes(superposer("artistes", artistesBruts)); afficherFiltres(); afficherArtistes(); }
   equipe = superposer("equipe", equipeBrute).sort((a, b) => (a.ordre || 0) - (b.ordre || 0)); afficherEquipe();
   actus = trierActus(superposer("actualites", actusBrutes)); afficherActus();
   opsNonAppliquees("textes").forEach((op) => document.querySelectorAll(`[data-texte="${op.id}"]`).forEach((e) => { if (e !== document.activeElement) e.textContent = op.data.valeur; }));
@@ -1816,7 +1830,7 @@ function demarrer() {
   db.collection("artistes").orderBy("nom").onSnapshot((snap) => {
     clearTimeout(minuteur);
     artistesBruts = snap.docs.map((d) => ({ id: d.id, ...d.data() }));
-    artistes = superposer("artistes", artistesBruts).sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+    artistes = trierArtistes(superposer("artistes", artistesBruts));
     afficherFiltres(); afficherArtistes();
   }, () => { clearTimeout(minuteur); messageErreur($("grille"), "Oups", "La galerie n'a pas pu être chargée."); });
 
