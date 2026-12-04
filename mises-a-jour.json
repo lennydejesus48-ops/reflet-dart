@@ -869,5 +869,18 @@
     "supprimer": true
    }
   ]
+ },
+ {
+  "id": "2026-12-04-photo-denise",
+  "titre": "Photo de Denise Gay dans « L'équipe »",
+  "ops": [
+   {
+    "col": "equipe",
+    "id": "denise-gay",
+    "data": {
+     "photoId": "images/equipe-denise-gay.jpg"
+    }
+   }
+  ]
  }
 ]
