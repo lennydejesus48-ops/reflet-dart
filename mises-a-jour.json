@@ -851,5 +851,23 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-04-corrections-jm",
+  "titre": "Corrections de Jean-Marc : Nathalie Armando, retrait du salon de Sanary",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "natalie-armando",
+    "data": {
+     "nom": "Nathalie Armando"
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-01-24-sanary",
+    "supprimer": true
+   }
+  ]
  }
 ]

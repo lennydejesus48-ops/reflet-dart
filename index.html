@@ -1745,7 +1745,10 @@ function opsNonAppliquees(col) {
 }
 function superposer(col, liste) {
   const parId = new Map(liste.map((x) => [x.id, { ...x }]));
-  opsNonAppliquees(col).forEach((op) => parId.set(op.id, { ...(parId.get(op.id) || { id: op.id }), ...op.data }));
+  opsNonAppliquees(col).forEach((op) => {
+    if (op.supprimer) parId.delete(op.id); // fiche retirée du site
+    else parId.set(op.id, { ...(parId.get(op.id) || { id: op.id }), ...op.data });
+  });
   return [...parId.values()];
 }
 function majTexte(id) {
@@ -1785,7 +1788,9 @@ async function appliquerMajs(liste) {
   for (const m of liste) {
     const lot = db.batch();
     // merge : seuls les champs indiqués sont remplacés, le reste de la fiche ne bouge pas
-    m.ops.forEach((op) => lot.set(db.collection(op.col).doc(op.id), op.data, { merge: true }));
+    m.ops.forEach((op) => op.supprimer
+      ? lot.delete(db.collection(op.col).doc(op.id))
+      : lot.set(db.collection(op.col).doc(op.id), op.data, { merge: true }));
     lot.set(db.collection("textes").doc("maj-" + m.id), { valeur: "appliquée le " + new Date().toLocaleString("fr-FR") });
     await lot.commit();
   }
