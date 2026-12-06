@@ -882,5 +882,22 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-06-actu-toulon",
+  "titre": "Actualité : « Reflets d'Arts, Reflets de vie » à la Mairie d'Honneur de Toulon (24 juin – 9 juillet 2026)",
+  "ops": [
+   {
+    "col": "actualites",
+    "id": "2026-06-24-toulon",
+    "data": {
+     "titre": "« Reflets d'Arts, Reflets de vie » à la Mairie d'Honneur de Toulon",
+     "debut": "2026-06-24",
+     "fin": "2026-07-09",
+     "texte": "Exposition collective des membres de l'association, proposée avec la Ville de Toulon à la Mairie d'Honneur, Carré du port, quai Cronstadt. Ouvert du lundi au vendredi de 9 h à 16 h 30, entrée libre. Renseignements : 04 94 36 37 25.",
+     "photoId": "images/actu-toulon-mairie-honneur.jpg"
+    }
+   }
+  ]
  }
 ]
