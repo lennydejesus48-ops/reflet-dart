@@ -899,5 +899,22 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-07-noel-hyeres",
+  "titre": "Actualité : exposition de Noël à la Galerie du Forum, Casino de Hyères (11 – 20 décembre 2026)",
+  "ops": [
+   {
+    "col": "actualites",
+    "id": "2026-12-11-noel-hyeres",
+    "data": {
+     "titre": "Exposition de Noël des créateurs de Reflets d'Art – Galerie du Forum, Hyères",
+     "debut": "2026-12-11",
+     "fin": "2026-12-20",
+     "texte": "Des idées cadeaux pour Noël ! Les créateurs de l'association exposent à la Galerie du Forum du Casino de Hyères (avenue Ambroise Thomas), de 10 h à 18 h, entrée libre et gratuite.\nDu 11 au 15 décembre : Dolorès Aimé, Nathalie Armando, Françoise Berthouze, Chantal Cesana, Maryse Fontaine, Georges Hassold, Nicole Jouvelier, Marie-Pierre Lecorps, Maryse Piat, Colette Rémy et Sylvie Seghetto.\nDu 16 au 20 décembre : Dolorès Aimé, Françoise Berthouze, Martine Calloch, Annie Draux, Jean-Pierre François, Dominique Gaudray, Michèle Henriet, Josette Micossi, Maryse Piat, Claude Robinet et Vanessa Zanini.",
+     "photoId": "images/actu-noel-hyeres-2026.jpg"
+    }
+   }
+  ]
  }
 ]
