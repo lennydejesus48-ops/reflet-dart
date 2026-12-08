@@ -1762,5 +1762,1652 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-08-sans-coordonnees",
+  "titre": "Aucune coordonnée d'artiste sur le site (contact uniquement via le site) + retour de l'expo de Sanary",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "adeline-dupont",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "alain-estival",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "alain-fascio",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "alain-filippi",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "andre-poissy",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "angelique-fayoux",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "anne-dunaux",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "anne-marie-corsi",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "annie-draux",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "annie-pinard",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": "",
+     "bio": "C’est à l’automne 2008, avec l’irruption d’un appareil photographique numérique au sein de la famille que s’est déclenché en moi ce besoin d’immortaliser ces fulgurances visuelles qui m’accompagnent depuis toujours.\nQui mieux que Léonard de Vinci avec cette citation peut représenter mon approche photographique :\n« Il ne devrait pas être difficile de vous arrêter quelquefois pour contempler, les taches d’un mur, les nuages, les cendres d’un feu, de la boue, des reflets, des ombres, vous y trouveriez des idées réellement merveilleuses »\nC’est ainsi que j’explore Toulon, ses environs, ou parfois un petit coin de Bretagne au pays de Brocéliande.\nOpérant sur le mode Proxi photo, j’ai pu capter des images où réalité et illusion cohabitent, s’enchevêtrent, se superposent.\nPuis je m’emploie à faire émerger ce que mon œil perçoit et le rendre perceptible à tous, en ravivant couleurs et contrastes. Nous sommes au royaume de la Paréidolie."
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "armelle-callenes",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "aurelia-arzur",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "betty-fevrier",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "brigitte-tournier",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "carlota-sanjuan",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "catherine-giraud",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "catherine-richard",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "chantal-cesana",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "chantal-roy",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "chantal-vigan",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christian-candelier",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christian-severy",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christiane-tacussel",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christine-clerc",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christine-henry-de-saint-gervais",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christine-paulet",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christine-suissia",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "claude-coste",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "claude-robinet",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "colette-remy",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "corinne-paris",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "daniel-aubert-dann",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "daniel-laforge",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "daniele-defesche",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "danielle-caille",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "daria-koltchanov",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "denis-trapani",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "denise-gay",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dolores-aime",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dominique-archer-magnani",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dominique-blondeau",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dominique-bouchaud",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dominique-dauzat",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dominique-eiffler",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dominique-gaudrey",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "elisabeth-estienne",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "elisabeth-siri",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "elisabeth-tedone",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "fabien-licata",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "fabienne-greco",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "francois-fort",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "francoise-berthouze",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "francoise-lelievre",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "francoise-meyer",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "francoise-salon",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "georges-cabot",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "georges-hassold",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "gerard-lebon",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "gerard-samuyllo",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "gerard-suissia",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "ghislaine-leonard",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "gisele-labrat",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "guy-vallee",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "helene-icard",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "herve-rongemaille",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "isabelle-le-bas",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "isabelle-tron",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "jane-trapani",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "jean-claude-cure",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "jean-patrick-imbo",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "jill-summer",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "jn097j4smjpnl4kwd3cz",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "johanna-lisa-ardid",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "josette-karsenti",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "josette-micossi",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "josy-acarie",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "judit-stowe",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "julia-coletto",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "karine-locke",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "kathypic",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "laura-dreyer",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "laure-ronceret",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "laurence-berger",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "laurence-casanova",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "laurence-de-bellescize",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "lekann",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "linda-gourbdji-cazivassilio",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "lise-oerlemans",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "lucien-fabre",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": "",
+     "bio": "Né à Toulon en 1964, scolarité moyenne, banale, passionné de bande dessinée, je prends des cours de dessin aux beaux-arts de Toulon de nature morte puis de nus, etdes cours de bande dessinée en privé. En parallèle, je fais un apprentissage de charpentier tôlier à l’Arsenal de Toulon que je vais pratiquer quelques temps jusqà mes 20 ans. Puis je pars en congés sans soldes et quitte la ville, je réalise quelques petites histoires de bandes dessinées en naviguant un peu en France, Bretagne, puis en Normandie et Paris où je fais le tour des maisons d' édition sans trop de succès.\n\nCe périple dura 7 ans. Ensuite, je rentre à Toulon, reprends mon emploi à mi-temps et je suis une année de scolarité aux beaux-arts. Autour de mes 30 ans, je commence à peindre mes premiers tableaux. Je fais mes premières expositions sur Marseille, galeries, bars ou restaurants au début des années 1990. Puis je reviens à Toulon, et reprends mon emploi à mi-temps, je mets la peinture un peu de côté, participe à quelques associations. Vers la fin des années 90, je participe à la conception des décors pour la pièce « Harold et Maud » avec la troupe de La Gargouille. Après 20 ans de travail normalisé, administratif à temps partiel à la DCAN, devenu par la suite DCNS et un peu d’écriture, je me décide à 50 ans à saisir une opportunité de départ volontaire pour me consacrer à la peinture et l’écriture.Depuis 2014, j’ai peint de nouveaux tableaux, à mon rythme et je cherche à les promouvoir autant que possible. En 2016, je fais du bénévolat au café-théâtre « 7éme Vague » à la Seyne sur mer et je créé pour la pièce « Dgé que fara » une affiche et des personnages installés sur scène. J’ai commencé à exposer en 2023, à la galerie bleue, place d’armes à Toulon. Depuis mon adhésion à l’association Reflets d’Art, en 2025, j’ai participé à deux expositions collectives, une à la Seyne sur mer, et une autre à La Crau."
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "luigi-zaza",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "lydie-mathon",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "marie-claire-costes",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "marie-pierre-lecorps",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "marie-vandem",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "marine-comte",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "martine-calloch",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "martine-palolillo",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "maryse-fontaine",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "maryse-piat",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "melanie-mattei",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michel-dupont",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michele-cordera",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michele-henriet",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michele-miconnet",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michele-navarro",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michele-said",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michele-villa-rosa-evain",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michelle-a-berrin",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "monique-combettes",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "muriel-martorelle",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "nadege-bona",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "nadege-jugling",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "nadine-petetin",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "natali-dervaux",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "natalia",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "natalie-armando",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "nathalie-montel",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "nathalie-tortel",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "nicole-jouvelier",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "noria-mahmoud",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "olivia-gautier",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "olivier-lamboley",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "olivier-mas",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "olivier-vinet",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "pascal-clery",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "patricia-chatrian",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "patricia-klotz",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "patricia-paget",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "patricia-thiers",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "patrick-cortez",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "pierre-colas",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "pierre-cuenca",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "roselyne-astier",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "sophie-brault",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "svetlana-ivanenko",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "sylvie-bourely",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "sylvie-josse-diereman",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "sylvie-nicolas-parra",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "sylvie-seghetto",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "sylvie-serre",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "thierry-dodrieux-armonievar",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "trinh-vlachopoulos",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "vanessa-zanini",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "veronique-fior",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "veronique-fontaine",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "veronique-gerard",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "viviane-sintes",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "yves-ruellan",
+    "data": {
+     "email": "",
+     "tel": "",
+     "instagram": "",
+     "facebook": "",
+     "lien": ""
+    }
+   },
+   {
+    "col": "actualites",
+    "id": "2026-01-24-sanary",
+    "data": {
+     "titre": "Salon d'art « Reflets de vie » à Sanary-sur-Mer",
+     "debut": "2026-01-24",
+     "fin": "2026-02-15",
+     "texte": "Première exposition collective de l'association à Sanary-sur-Mer : trente-deux artistes et près de cent cinquante œuvres à l'Espace Saint-Nazaire (8, rue Joseph Courrau), avec la Ville de Sanary. Peintures, sculptures, photographies, céramiques et verreries, du figuratif à l'abstrait. Ouvert du mardi au dimanche, de 10 h à 12 h 30 et de 14 h à 18 h 30.",
+     "photoId": "images/actu-sanary.jpg"
+    }
+   }
+  ]
  }
 ]

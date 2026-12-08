@@ -624,17 +624,8 @@ body.edition [data-texte]:focus { outline: 2px solid var(--sable); background: #
       <div class="champ"><label for="a-accroche">Phrase courte</label><input id="a-accroche" maxlength="140" placeholder="Ex. : Explorations texturées inspirées des falaises normandes."></div>
       <div class="ligne-2">
         <div class="champ"><label for="a-ville">Ville</label><input id="a-ville" maxlength="60"></div>
-        <div class="champ"><label for="a-lien">Site internet</label><input id="a-lien" type="url" placeholder="https://…"></div>
       </div>
-      <div class="ligne-2">
-        <div class="champ"><label for="a-instagram">Instagram</label><input id="a-instagram" type="url" placeholder="https://instagram.com/…"></div>
-        <div class="champ"><label for="a-facebook">Facebook</label><input id="a-facebook" type="url" placeholder="https://facebook.com/…"></div>
-      </div>
-      <div class="ligne-2">
-        <div class="champ"><label for="a-email">E-mail de l'artiste</label><input id="a-email" type="email" placeholder="artiste@exemple.fr"></div>
-        <div class="champ"><label for="a-tel">Téléphone de l'artiste</label><input id="a-tel" type="tel" placeholder="06 …"></div>
-      </div>
-      <p class="aide">Les coordonnées remplies s'affichent sur la fiche pour que les visiteurs puissent contacter l'artiste.</p>
+      <p class="aide">Par choix de l'association, aucune coordonnée d'artiste (téléphone, e-mail, site, réseaux) n'est publiée : les visiteurs contactent les artistes via le site.</p>
       <div class="champ" id="champ-compte"><label for="a-compte">E-mail du compte de l'artiste sur le site (privé)</label><input id="a-compte" type="email" placeholder="adresse avec laquelle l'artiste s'est inscrit">
         <span class="aide">L'artiste pourra modifier sa fiche et voir ses likes et ses messages. Cette adresse n'est pas affichée sur le site.</span></div>
       <div class="champ"><label for="a-bio">Présentation complète</label><textarea id="a-bio" maxlength="3000"></textarea></div>
@@ -1037,45 +1028,29 @@ function afficherArtistes() {
     if (mesLikes.has(a.id)) { const c = el("span", "coeur-carte", "♥"); c.title = "Dans vos favoris"; titre.appendChild(c); }
     tete.append(titre, disc);
 
-    carte.append(visuel, tete, el("p", "accroche", a.accroche || a.ville || ""));
+    carte.append(visuel, tete, el("p", "accroche", sansCoordonnees(a.accroche) || a.ville || ""));
     if (peutGerer) carte.appendChild(boutonsGestion(() => ouvrirFormArtiste(a), () => demanderSuppression("artistes", a.id, `La fiche de ${a.nom} sera retirée du site.`)));
     $("grille").appendChild(carte);
   });
 }
 
-/* Bloc "Contacter l'artiste" : réseaux, e-mail, téléphone */
+/* Bloc "Contacter l'artiste" : les visiteurs passent toujours par le site
+   (aucun téléphone, e-mail ou réseau social d'artiste n'est affiché, par choix de l'association) */
 function blocContacts(a) {
   const bloc = el("div", "contacts");
-  const reseaux = el("div", "liens-reseaux");
-  [["Instagram", a.instagram], ["Facebook", a.facebook], ["Site internet", a.lien]].forEach(([nom, url]) => {
-    if (!url || !/^https?:\/\//i.test(url)) return; // seulement des liens web valides
-    const l = el("a", "btn btn-contour btn-petit", nom + " ↗");
-    l.href = url; l.target = "_blank"; l.rel = "noopener";
-    reseaux.appendChild(l);
-  });
-  if (reseaux.children.length) bloc.appendChild(reseaux);
-
-  if (a.email) {
-    const ligne = el("div", "ligne-contact");
-    const mail = el("a", "", a.email);
-    mail.href = "mailto:" + a.email;
-    const copie = el("button", "btn btn-petit", "Copier l'e-mail");
-    copie.addEventListener("click", () => copier(a.email));
-    ligne.append(mail, copie);
-    bloc.appendChild(ligne);
-  }
-  if (a.tel) {
-    const ligne = el("div", "ligne-contact");
-    const copie = el("button", "btn btn-petit", "Copier le numéro");
-    copie.addEventListener("click", () => copier(a.tel));
-    ligne.append(el("span", "", a.tel), copie);
-    bloc.appendChild(ligne);
-  }
-  if (!bloc.children.length) {
-    bloc.appendChild(el("p", "aide", "Pour contacter cet artiste, écrivez à l'association : " + $("txt-email").textContent.trim()));
-  }
-  bloc.prepend(el("p", "label", "Contacter l'artiste"));
+  bloc.append(el("p", "label", "Contacter l'artiste"),
+    el("p", "aide", "Pour contacter cet artiste, envoyez-lui un message avec le formulaire ci-dessous, ou écrivez à l'association depuis la page Contact."));
   return bloc;
+}
+// Retire d'un texte toute coordonnée qui permettrait de contacter l'artiste en dehors du site
+function sansCoordonnees(t) {
+  return (t || "")
+    .replace(/[\w.+-]+@[\w-]+(\.[\w-]+)+/g, "")                                  // e-mails
+    .replace(/(\+33\s?|0)[1-9]([\s.-]?\d{2}){4}/g, "")                           // téléphones
+    .replace(/(https?:\/\/|www\.)\S+/gi, "")                                       // liens
+    .replace(/\b[\w-]+\.(com|fr|net|org|eu|art|info)\b\/?\S*/gi, "")              // sites (exemple.com)
+    .replace(/@[\w.]{3,}/g, "")                                                     // pseudos de réseaux
+    .replace(/[ \t]{2,}/g, " ").trim();
 }
 
 function ouvrirFiche(a) {
@@ -1089,8 +1064,8 @@ function ouvrirFiche(a) {
   const texte = el("div", "fiche-texte");
   const disc = el("p", "surtitre", a.discipline);
   texte.append(disc, el("h2", "", nomAffiche(a.nom)), el("p", "ville", a.ville ? a.ville : ""));
-  if (a.accroche) { const acc = el("p", "", a.accroche); acc.style.cssText = "font-family:var(--serif);font-size:1.3rem;font-style:italic;margin-top:18px"; texte.appendChild(acc); }
-  texte.appendChild(el("p", "bio", a.bio || "Présentation à venir."));
+  if (a.accroche) { const acc = el("p", "", sansCoordonnees(a.accroche)); acc.style.cssText = "font-family:var(--serif);font-size:1.3rem;font-style:italic;margin-top:18px"; texte.appendChild(acc); }
+  texte.appendChild(el("p", "bio", sansCoordonnees(a.bio) || "Présentation à venir."));
   texte.appendChild(blocContacts(a));
   texte.appendChild(blocSocial(a));
   f.append(visuel, texte);
@@ -1185,12 +1160,7 @@ function ouvrirFormArtiste(a = null) {
   $("a-discipline").value = a?.discipline || "Peinture";
   $("a-accroche").value = a?.accroche || "";
   $("a-ville").value = a?.ville || "";
-  $("a-lien").value = a?.lien || "";
   $("a-bio").value = a?.bio || "";
-  $("a-instagram").value = a?.instagram || "";
-  $("a-facebook").value = a?.facebook || "";
-  $("a-email").value = a?.email || "";
-  $("a-tel").value = a?.tel || "";
   // Seul l'administrateur relie un compte à une fiche
   $("champ-compte").hidden = !peutGerer;
   $("a-compte").value = "";
@@ -1223,9 +1193,8 @@ $("form-artiste").addEventListener("submit", async (e) => {
     const donnees = {
       nom: $("a-nom").value.trim(), discipline: $("a-discipline").value,
       accroche: $("a-accroche").value.trim(), ville: $("a-ville").value.trim(),
-      lien: $("a-lien").value.trim(), bio: $("a-bio").value.trim(),
-      instagram: $("a-instagram").value.trim(), facebook: $("a-facebook").value.trim(),
-      email: $("a-email").value.trim(), tel: $("a-tel").value.trim(),
+      bio: sansCoordonnees($("a-bio").value.trim()),
+      lien: "", instagram: "", facebook: "", email: "", tel: "", // jamais de coordonnées d'artiste
       photoId, oeuvres, creeLe: artisteEdite?.creeLe || Date.now()
     };
     const col = db.collection("artistes");
