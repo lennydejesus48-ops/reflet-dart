@@ -916,5 +916,851 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-08-fiches-2027",
+  "titre": "Fiches 2027 envoyées par Jean-Marc : 19 fiches mises à jour et 15 nouveaux artistes",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "dolores-aime",
+    "data": {
+     "bio": "Née à HYÈRES, j’ai d’abord exercé le métier de préparatrice en pharmacie avant de me consacrer pleinement à la création artistique. La terre est devenue mon moyen d’expression privilégié. A partir d’un simple bloc d’argile j’adore façonner des sculptures qui racontent une histoire qu’il s’agisse d’animaux ou de figurines. Mes femmes se déclinent dans des univers contrastés tantôt empreints de douceur et de sensualité, tantôt inspirés d’une esthétique futuriste. En parallèle de mon travail de sculpture, je crée également des bijoux, prolongeant ainsi mon goût pour les formes, les matières et le détail. À travers chacune de mes créations, je cherche à révéler la force, la beauté et l’émotion que la terre peut exprimer lorsqu’elle prend vie entre mes mains.",
+     "oeuvres": [
+      {
+       "id": "images/dolores-aime-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dolores-aime-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dolores-aime-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "laurence-berger",
+    "data": {
+     "bio": "Grâce aux visites de musées initiées par mes parents et que je perpétue, j’ai pu élargir le champ de mon plaisir et de mes connaissances artistiques. De l’impressionnisme de Degas à la force et aux couleurs de Van Gogh, du génie de Picasso jusqu’à l’abstraction lyrique de Zao Wou Ki, l’art me passionne et me nourrit. J’ai suivi les cours en atelier de plusieurs professeurs. Après leurs apports techniques (dessin, couleurs, composition…), leur aide inestimable m’a permis de croire en moi, de penser qu’il m’était possible, à moi aussi de créer. Alors, artiste ? Oui, je l’espère ! Mais aussi sportive, professeur, plongeuse, navigatrice… J’aime la mer et le corps humain… De la mer vient la couleur, l’horizon ou la profondeur. Et le corps, c’est l’histoire de ma vie ! L’exploration du corps, son fonctionnement, son éducation, son dépassement a été le moteur d’une grande partie de mon existence. Le faire vivre sur ma toile en est un prolongement et peut-être l’aboutissement de cette démarche qui m’a toujours passionnée. En quarante ans de travail, je n’ai cessé de questionner le corps, son mouvement, son expression, sa force puis sa représentation. La spontanéité gestuelle et une palette de couleurs assumée contribuent à sculpter sa plastique et à révéler l’émotion qui s’en dégage. Après une approche sportive et éducative, maintenant le corps prend vie sur ma toile, dans une peinture expressive et contemporaine. Et puis il y a la mer… Le contact de l’eau sur la peau, l’horizon à perte de vue, les embruns sur la crête des vagues, le coucher du soleil au mouillage, le reflet de la lumière sous la surface… Une source d’inspiration infinie, une libération du geste face à la toile. Plus abstraite, ma peinture s’inscrit dans le lâcher prise, la spontanéité, les multiples variations du bleu, l’exploration de l’émotion. J’aime jouer sur la transparence et la profondeur. Je travaille surtout au couteau et laisse une certaine autonomie à ma peinture. Ses imperfections ou ses hasards participent à la force de la représentation de la mer et à la puissance de l’imagination. Sans émotion, ma peinture ne serait pas..",
+     "oeuvres": [
+      {
+       "id": "images/laurence-berger-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/laurence-berger-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/laurence-berger-f27-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/laurence-berger-f27-4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "nadege-bona",
+    "data": {
+     "bio": "La nature est une véritable source d’inspiration pour mes créations. L’originalité de mon travail réside dans l’association des matières naturelles comme le bois flotté, le bois de vigne, la corde et la céramique. Je recherche l’équilibre et l’harmonie en mélangeant ce que je trouve lors de mes promenades en pleine nature."
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "martine-calloch",
+    "data": {
+     "bio": "Installée à la Farlède, La Ressourcière est née d’une volonté simple : redonner du sens à la consommation en valorisant des objets et meubles anciens. Martine CALLOCH, sa fondatrice, a choisi de mettre son savoir-faire au service du réemploi et perpétue ainsi un métier d’art ancien. Après une formation en rénovation de meubles à Aix-en-Provence puis l’obtention du titre d’abat-jouriste d’Art à Versailles, elle redonne vie aux meubles et crée des abat-jours pour des lampes de caractère, anciennes ou contemporaines. Elle propose des abat-jours uniques sous sa marque Clair de Lume et du sur mesure adapté à vos envies.",
+     "oeuvres": [
+      {
+       "id": "images/martine-calloch-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/martine-calloch-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/martine-calloch-f27-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/martine-calloch-f27-4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michele-cordera",
+    "data": {
+     "bio": "Autodidacte et dessinant depuis l’enfance j’ai appris les différentes techniques de peinture à la suite de stages.\n1978 : cours du soir à l’école des Beaux-arts de Toulon dans l’atelier de Georges Palmieri ; puis à la Palette Six-Fournaise. Après plusieurs voyages en Italie et aux Pays-Bas, et passionnée par l’art de la Renaissance, je m’intéresse à la peinture en trompe-l’œil (acrylique et huile). A partir de 1985 je m’intéresse particulièrement à l’aquarelle, attirée par sa spontanéité, sa transparence et par le travail de l’eau et des pigments. Par l’intermédiaire de l’association « Reflets d’art » j’ai pu grâce aux stages de Georges N’Guyen, progresser dans la peinture non figurative à l’acrylique qui m’a fait évoluer dans mon approche de l’aquarelle .\nJe me consacre surtout à l’aquarelle, plus proche de ma sensibilité, elle me permet d’exprimer et de faire partager les émotions nées de la contemplation de la nature, d’ambiances, d’atmosphères, de voyages. Mon cheminement artistique évolue au gré de toutes ces influences et des expériences nouvelles ; ce qui m’intéresse avec l’aquarelle c’est la transparence de ses couleurs et je travaille de plus en plus la technique de l’aquarelle humide sur humide; c’est une recherche permanente d’équilibre entre pigments et eau, textures, granulations, travail difficile et passionnant qui donne parfois des effets surprenants et inattendus.",
+     "oeuvres": [
+      {
+       "id": "images/michele-cordera-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michele-cordera-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michele-cordera-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "laurence-de-bellescize",
+    "data": {
+     "bio": "Baignée par les nombreuses aquarelles et tableaux à l’huile de mon grand père et de mon père, j’ai suivi de nombreuses cessions aux beaux-arts à Lyon, Valence, Toulon, et ma préférence va sur la pratique de la terre. Cela me permet de transformer la matière en personnage en 3D exprimant un sentiment, une tendresse, une sérénité. La non expression du visage permet à chacun d’imaginer l’identification de l’être représenté. Façonner l’argile est pour moi une activité relaxante où le temps n’existe plus.",
+     "oeuvres": [
+      {
+       "id": "images/laurence-de-bellescize-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/laurence-de-bellescize-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/laurence-de-bellescize-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "maryse-fontaine",
+    "data": {
+     "bio": "J’ai commencé à peindre un simple œuf de poule, en 2010 puis j’en ai découpé un autre pour faire un coffret. Au fil du temps, j’ai affiné mes décorations, étudié des techniques en faisant diverses compositions. Je prends plaisir à faire découvrir leur taille, leur forme et leurs couleurs surprenantes. L’œuf est si fragile, et pourtant …",
+     "oeuvres": [
+      {
+       "id": "images/maryse-fontaine-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/maryse-fontaine-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/maryse-fontaine-f27-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/maryse-fontaine-f27-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/maryse-fontaine-f27-5.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/maryse-fontaine-f27-6.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "kathypic",
+    "data": {
+     "bio": "Mon travail se situe entre le figuratif et l’abstrait, au gré de mes envies, de mes voyages et de mes rencontres. J’utilise la matière sous toutes ses formes, travaille à l’huile ou à l’acrylique avec pinceaux, couteaux, spatules doigts, chiffons, papier etc…J’aime aussi expérimenter de nouvelles techniques et pratiques et insère avec plaisir des éléments aussi divers que le sable, le plâtre, le tissu, la feuille d’or ou encore les strass et les miroirs dans mes tableaux. La couleur est au centre de mon travail, c’est pourquoi j’ai suivi assez récemment les cours de Solange Triger sur ce thème au sein de l’Ecole Supérieure d’art et de design de Toulon.",
+     "oeuvres": [
+      {
+       "id": "images/kathypic-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/kathypic-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/kathypic-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "roselyne-astier",
+    "data": {
+     "bio": "Soucieuse d’une certaine élégance, accompagnée d’une pointe d’excentricité, Lmême Bijoux Créateur s’autorise toutes les fantaisies pour que les collections qu’elle propose soient uniques, aériennes et colorées. La dentelle métallique, le tissu, le tulle, les perles, la nacre, la résille et bien d’autres matières encore sont interprétés et transformés dans son atelier varois pour devenir un « BIJOU COUTURE ».\nEn 2019, Lmême Bijoux – Créateur ® est reconnue ARTISAN MÉTIERS D’ART par la CHAMBRE DES MÉTIERS DU VAR. Roselyne de Lmême accorde une attention particulière à chacune de ses créations, à chacune de ses clientes ! Ses bijoux se dévoilent lors de salons ou expositions réservés aux créateurs et dans des galeries qu’elle investie régulièrement.",
+     "oeuvres": [
+      {
+       "id": "images/roselyne-astier-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/roselyne-astier-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/roselyne-astier-f27-3.jpg",
+       "titre": ""
+      }
+     ],
+     "photoId": "images/roselyne-astier-portrait.jpg"
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "marie-pierre-lecorps",
+    "data": {
+     "bio": "Ayant toujours aimé et pratiqué des activités manuelles tricot, crochet, broderie au point compté et ce depuis ma plus tendre enfance, j'ai découvert en 2019, lors d'un salon à Toulon le crochet avec des perles Miyuki.\nCurieuse j'ai voulu en apprendre davantage et j'ai découvert les multiples techniques de tissage de perles de part le monde.\nJe me suis essayée, en autodidacte, au tissage avec une aiguille et du fil et la passion pour ce travail minutieux est venue et ne m'a plus quittée m'amenant à participer depuis 2023 à des expositions et salons.",
+     "oeuvres": [
+      {
+       "id": "images/marie-pierre-lecorps-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/marie-pierre-lecorps-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/marie-pierre-lecorps-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "josette-micossi",
+    "data": {
+     "bio": "Ma vie professionnelle s’est entièrement déroulée dans la mode parisienne chez\nBALENCIAGA (première main), COURREGES (seconde d’atelier) et HANAE MORY (Première d’atelier) où j’ai participé aux superbes créations de ces maîtres de renommée\nInternationale.\nLa retraite venue, à mon tour, j’ai désiré faire œuvre de créations personnelles en étudiant et réalisant dans différents domaines des arts décoratifs souvent très proches de la couture. Pendant 9 ans, j’ai appris l’art du boutis et du piqué marseillais dans le cadre du club de Solliès-Pont. J’ai ensuite étudié la réfection de fauteuils anciens sous la houlette d’un ancien élève de la célèbre l’école Boulle.\nParallèlement j’ai suivi pendant 8 ans des cours de loisirs créatifs, pour confectionner des boites en cartons colorées, des statues stylisées, des assiettes décorées dont les photos suivantes donnent quelques exemples de créations.\nJ’espère continuer à œuvrer le plus longtemps possible sur cet itinéraire créatif, réalisant ainsi une partie de mon rêve d’enfance.",
+     "oeuvres": [
+      {
+       "id": "images/josette-micossi-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/josette-micossi-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/josette-micossi-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "maryse-piat",
+    "data": {
+     "bio": "J’ai toujours eu du gout pour la création artistique, alliant imagination et esprit de géométrie. Durant les années 80, j’ai effectué de nombreux travaux de Patchwork américain et de Quilting. Cette activité était un loisir conciliable avec mes obligations professionnelles. Depuis ma retraite en 2008, je dispose de tout mon temps ; j’ai formé le projet de m’initier à la mosaïque et j’ai suivi des cours à cet effet. Ce qui était un passe-temps est devenu une véritable passion créatrice. J’ai participé à plusieurs expositions qui ont suscité l’intérêt des visiteurs, dans le cadre de diverses associations : La Palette Ollioulaise, l’association ACTE de la Seyne sur Mer, Mouvement des Arts de Hyères les Palmiers, et Reflets d’Art de Toulon. Aujourd’hui, je suis en mesure d’exposer une production dans des domaines diversifiés, tels que, Tableaux, Miroirs, Signes du Zodiaque, Lampes de salon etc."
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "annie-pinard",
+    "data": {
+     "bio": "C’est à l’automne 2008, avec l’irruption d’un appareil photographique numérique au sein de la famille que s’est déclenché en moi ce besoin d’immortaliser ces fulgurances visuelles qui m’accompagnent depuis toujours.\nQui mieux que Léonard de Vinci avec cette citation peut représenter mon approche photographique :\n« Il ne devrait pas être difficile de vous arrêter quelquefois pour contempler, les taches d’un mur, les nuages, les cendres d’un feu, de la boue, des reflets, des ombres, vous y trouveriez des idées réellement merveilleuses »\nC’est ainsi que j’explore Toulon, ses environs, ou parfois un petit coin de Bretagne au pays de Brocéliande.\nOpérant sur le mode Proxi photo, j’ai pu capter des images où réalité et illusion cohabitent, s’enchevêtrent, se superposent.\nPuis je m’emploie à faire émerger ce que mon œil perçoit et le rendre perceptible à tous, en ravivant couleurs et contrastes. Nous sommes au royaume de la Paréidolie.\nPour un aperçu de mes présentations depuis 2022 je vous invite à consulter mon site :\nVoirdifferemment.com",
+     "oeuvres": [
+      {
+       "id": "images/annie-pinard-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/annie-pinard-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/annie-pinard-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "andre-poissy",
+    "data": {
+     "bio": "L’artisan créateur file vers l’inconnu que l’expérience et l’intuition ont longuement aiguisé son savoir faire. Beaucoup d’artistes m’ont influencé et montré la voie à suivre: L’imaginaire. Mes matériaux de prédilection sont : La terre, la pierre, le métal, le plâtre, et les objets de récupération.\nLA TECHNIQUE : Après quelques dessins préparatoires ou une maquette en terre je construis ma sculpture par assemblage avec différents matériaux à la manière d’un puzzle. Ce que j’aime avant tout, c’est le mélange des styles, des époques et des matériaux pour aboutir à des hybrides. Tout ces matériaux recyclés, détournés sont pour moi une matière précieuse dans mon processus créatif. C’est aussi une façon écologique de rendre vie à des objets usés, oubliés dans un style baroque."
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "claude-robinet",
+    "data": {
+     "bio": "Artiste verrier autodidacte et j’ai vraiment débuté ma carrière fin 2015, un peu avant de prendre ma retraite de médecin de marine. Je dessine et fabrique des vitraux en dalles de verre épaisses dont les morceaux sont liés par du ciment ou par de la résine époxy. Cette technique est très différente du vitrail « classique » où les morceaux de verre mince (3 mm épaisseur) sont sertis par des baguettes de plomb soudées entre elles. Travailler la dalle de verre épaisse est un métier qui m’a été enseigné par mon père, lui-même architecte d’intérieur et maître-verrier. Après une mise en sommeil de presque 30 ans, j’ai repris avec bonheur le façonnage du verre épais. Tailler et sculpter les dalles de verre épaisses (20 à 25 mm) et colorées dans la masse permet de faire jouer et danser la lumière dans les multiples teintes des dalles et les joints sombres entre les verres subliment encore leur éclat. Les joints peuvent être réalisés en ciment gris ou blanc ou en résine époxy sombre. Je fabrique avec passion mes vitraux dans un atelier situé sur les pentes du Faron, la montagne qui domine la ville et la rade de Toulon. Figuratifs ou pas, mes vitraux peuvent soit être mis en place dans une ouverture éclairée par de la lumière naturelle, soit posés sur un support éclairé de façon indirecte. Ils peuvent aussi être déclinés en tables (basses) lumineuses éclairées partien dessous grâce à une dalle LED ou simplement par la lumière naturelle.",
+     "oeuvres": [
+      {
+       "id": "images/claude-robinet-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/claude-robinet-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/claude-robinet-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "sylvie-seghetto",
+    "data": {
+     "bio": "Originaire des Vosges et passionnée depuis très jeune par le dessin, autodidacte à la peinture à l’huile depuis 1995 et depuis fin 2013 inscrite à des cours d’aquarelle donnant une ouverture vers l’encre de chine voire les pastels. Adorant la photographie, toujours à la recherche de sujets à peindre.\nDémarche artistique. Depuis 2018 j’ai créé des livres sculptés représentant des animaux ou des personnes artistes ou publiques. La sculpture d’un livre dure environ une semaine de minutie (découpe aux ciseaux à ongles)."
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "gerard-suissia",
+    "data": {
+     "bio": "Peintre abstrait français, En 1997, je rejoins le groupe « Art Significatif » et fait de ma peinture un langage : j’associe signes, sens et esthétique pour rendre lisible l’évolution de l’homme et des sociétés. Ma signature ? Une représentation abstraite de la ville. J’intègre l’écriture — lettres, mots, noms de lieux — comme matière esthétique, et transforme le paysage urbain en abstraction compréhensible. C’est le cœur de ma série majeure, « LES CAPITALES » : Paris, Rome, Londres, Bruxelles, Pékin, New York, Madrid,\nAthènes, Moscou, Lisbonne, Prague... Reconnu internationalement, notamment en Chine, j’ai obtenu le Grand Prix International des Arts à Pékin en 2015, une Grande Médaille d’Or à Cannes, et la Médaille des Arts de la Côte-d’Azur 2022. Artiste coté, j’expose régulièrement en France, comme au Salon d’Art de Hyères et au Salon International d’Art Contemporain d’Avignon en 2024, Salon International d’Art Contemporain (SIAC Marseille, 2025 - 2026) En une phrase : Un peintre de l’abstrait, qui écrit les villes pour mieux les faire voir.",
+     "oeuvres": [
+      {
+       "id": "images/gerard-suissia-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/gerard-suissia-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/gerard-suissia-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "guy-vallee",
+    "data": {
+     "bio": "Guy VALLEE, architecte à la retraite, se souvient du temps où le Dessin Assisté par Ordinateur, n’était pas encore présent dans les agences. A cette époque, pour animer et donner l’échelle des bâtiments, il était de mise de faire figurer sur les coupes et les façades, de petits personnages appelés « Grouillots ». Lors d’un voyage au Canada, pour animer ses soirées, il participa à un atelier de céramique d’où naquit sa première oeuvre consacrée aux « Grouillots » : un vide poche en céramique qui connu un triste destin et dont on peut encore voir les restes dans sa collection privée. Salué par les animateurs de l’atelier, Guy se mit dés lors, à réaliser différentes œuvres basées sur la thématique des « Grouillots ». D’abord de manière épisodique et souvent dans le cadre de cadeaux personnalisés, les réalisations sont devenues plus intenses ces dernières années.\nChaque oeuvre personnelle et différente est :\n- l’expérimentation d’un support, d’un matériau ou d’une technique.\n- Une histoire à déchiffrer ou à s’inventer.\n- Un état d’âme ou un sentiment.\n.",
+     "oeuvres": [
+      {
+       "id": "images/guy-vallee-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/guy-vallee-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/guy-vallee-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "vanessa-zanini",
+    "data": {
+     "bio": "Plasticienne et peintre, j’explore des sujets comme la relation de l’homme avec son environnement naturel, l’anthropomorphisme, les émotions dont l’amour. Je travaille sur la symbolique liée à la nature et à la condition humaine. Avec « les p’tits Mignons »,j’attribue des attitudes humaines à des animaux en utilisant la peinture sur des portraits issus de photographies anciennes. En attribuant des émotions et des intentions humaines, je permets aux spectateurs de se projeter dans l’œuvre et de s’interroger sur eux-mêmes. Ces figures hybrides agissent comme des miroirs invitant le public à explorer ses propres émotions. Je questionne sur notre rapport à la nature et notre instinct de domination. Avec les « les casses têtes », je confronte différents éléments fixés entre eux. Chaque objet utilisé compte, chaque geste est réfléchi. J’utilise des têtes de poupée qui ont de tout temps fasciné ou dérangé que je casse puis recolle avec de l’or (Kintsugi) Ainsi réparé, l’objet prend paradoxalement toute sa valeur d’avoir été brisé. Orné de sa cicatrice, il raconte son histoire et nous enseigne qu’un accident n’est pas une fin en soi mais rend chaque objet (chaque individu) unique et plus beau. Je combine dans une perspective de réparation la nature délicate de la mousse qui symbolise le printemps éternel et dégage une beauté apaisante et la nature mécanique et structurée des engrenages. Visuellement cela crée un contraste qui attire le regard et captive l’imagination. Je capte la substantifique moelle de mes peintres favoris et explore des univers poétiques et des thèmes de société. Mes « Agapé » représente l’amour universel. Mes peintures sont proches du courant des réalistes avec des scènes de vie et des portraits à la peinture acrylique et à l’huile. Je peins les éléments irrationnels des émotions et de l’inconscient. J’utilise des métaphores et travaille sur la symbolique. J’explore la psychologie par la peinture. « Regardez bien car ce que vous voyez n’est que le sommet de l’iceberg... »",
+     "oeuvres": [
+      {
+       "id": "images/vanessa-zanini-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/vanessa-zanini-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/vanessa-zanini-f27-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/vanessa-zanini-f27-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/vanessa-zanini-f27-5.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "monique-combettes",
+    "data": {
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Monique Combettes",
+     "discipline": "Peinture",
+     "bio": "",
+     "oeuvres": [
+      {
+       "id": "images/monique-combettes-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/monique-combettes-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/monique-combettes-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "patrick-cortez",
+    "data": {
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Patrick Cortez",
+     "discipline": "Sculpture",
+     "bio": "Mon chemin débute tardivement avec la rencontre d’un caillou, le cuivre, lui, viendra un peu plus tard. Ces materiaux hanteront désormais mes nuits. Pouvez-vous imaginer à quel point… ? Le travail du marbre et du cuivre peut me transcender. C’est dans mes souvenirs que je trouve mes sources d’inspirations sur la féminité, la famille, la sensualité, la nostalgie y a sa place. Comment vous dire à quel point cette pierre et ce métal sont fascinants à travailler et associer ? Autodidacte je travaille toujours en taille directe et opte pour un style plutôt classique.",
+     "oeuvres": [
+      {
+       "id": "images/patrick-cortez-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/patrick-cortez-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/patrick-cortez-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "annie-draux",
+    "data": {
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Annie Draux",
+     "discipline": "Créatrice",
+     "bio": "Je suis venue à la la carterie créative il y a 22 ans. J'ai découvert cette technique de découpe dans les magasins de loisirs créatifs et c'est devenu une passion. Il y a une quinzaine d'années J'ai découvert la broderie sur carte que j'associe avec le 3D. Je fais découvrir ma passion au travers des expositions",
+     "oeuvres": [
+      {
+       "id": "images/annie-draux-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/annie-draux-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/annie-draux-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michel-dupont",
+    "data": {
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Michel Dupont",
+     "discipline": "Sculpture",
+     "bio": "Artiste plasticien, je développe une sculpture figurative en terre cuite ou le corps féminin devient un acte d’autorité. Mes figures occupent l’espace sans chercher l’approbation : elles s’imposent par la posture, le volume et la matière.\nLeur féminité est assurée, leur sensualité frontale, leur présence indiscutable. Ces femmes ne sont ni idéalisées ni offertes au regard – elles le dominent. L’arrogance qui se dégage de certaines pièces est volontaire : elle est le signe d’une fierté, d’une liberté conquise, d’une souveraineté incarnée. La terre cuite brute et dense, renforce cette tension entre chair et puissance, ancrant mes sculptures dans une affirmation radicale du féminin. Je représente des femmes conquérantes, volontaires arrogantes qui occupent l’espace sans justification.",
+     "oeuvres": [
+      {
+       "id": "images/michel-dupont-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michel-dupont-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michel-dupont-f27-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michel-dupont-f27-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michel-dupont-f27-5.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "alain-estival",
+    "data": {
+     "accroche": "Ferronnier d'art",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Alain Estival",
+     "discipline": "Sculpture",
+     "bio": "Ferronnier d'art. Je travaille en général le métal à chaud à la forge. Mais là un petit changement je travaille l'acier à froid. Mes créations sont inspirés principalement par la Provence mes voyages et la nature qui m'entoure.",
+     "oeuvres": [
+      {
+       "id": "images/alain-estival-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-estival-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-estival-f27-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-estival-f27-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-estival-f27-5.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "olivia-gautier",
+    "data": {
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Olivia Gautier",
+     "discipline": "Peinture",
+     "bio": "Artiste peintre et directrice artistique indépendante depuis plus de dix ans, je bénéficie d’une double formation artistique, théorique et pratique. Je développe une peinture figurative contemporaine, sensible et intimiste, explorant la poésie du quotidien, la sensualité du vivant et la beauté de l’éphémère.\nLa couleur, la lumière et la composition occupent une place essentielle dans ma recherche picturale.",
+     "oeuvres": [
+      {
+       "id": "images/olivia-gautier-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/olivia-gautier-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/olivia-gautier-f27-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/olivia-gautier-f27-4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "daria-koltchanov",
+    "data": {
+     "accroche": "DARYNA",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Daria Koltchanov",
+     "discipline": "Céramique",
+     "bio": "Daria Koltchanov est une artiste d’origine Ukrainienne, d’où son nom d’artiste DARYNA, et Française d’adoption. En 1994 elle a attrapé le virus d’argile à l’atelier de Jeanne Virion à Montigny sur Loing, puis s’est formée à l’Ecole d’Art et de Céramique dans les anciens ateliers d’Henri Matisse à Paris. Dans son œuvre DARYNA s’est donnée pour mission de retranscrire par les moyens plastiques notre rapport essentiel à la Nature, la source de vie et des émotions humaines. La Terre, le Feu, l’Eau, l’Air, le Cosmos et le Temps sont pour elle les éléments d’exploration tout autant que les outils de création. Ses œuvres laissent place aux formes sobres et contemplatives, aux empreintes … où les délicates nervures d’une feuille deviennent les pulsations vibrantes de la Vie. Réveiller la mémoire et l’élan des instants précieux de sérénité, de bonheur d’être en harmonie avec la Nature, donner une expression plastique et chromatique aux émotions les plus profondes qu’elle suscite en nous, pour mieux la protéger avec bonheur. DARYNA a plusieurs cordes à son arc et multiplie sans cesse des expérimentations innovantes dans le domaine de l’art, tout comme auparavant dans celui de la science. Son champ de recherches plastiques oscille entre la sculpture et la peinture, la gravure et la photo. Ses techniques évoluent tout en s’enrichissant mutuellement.",
+     "oeuvres": [
+      {
+       "id": "images/daria-koltchanov-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/daria-koltchanov-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/daria-koltchanov-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "sylvie-serre",
+    "data": {
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Sylvie Serre",
+     "discipline": "Peinture",
+     "bio": "Le dessin est un compagnon de toujours. Son trait joue avec la couleur une partition graphique subjective, une figuration résolument rêvée «entre réel et virtuel».\nJe croise différentes techniques entre elles pour leur fluidité créatrice. Lumières, matières et reliefs naissent ainsi des contrastes et des transparences de couleurs en lien avec l'architecture du trait. Ce dialogue tend pas à pas vers un équilibre final que je souhaite réjouissant pour l'oeil.\nJe suis née dans les Ardennes en 1952. Je vis et travaille dans le Sud-Est de la France depuis 1980.\nMa formation pratique s'est nourrie de photo argentique, de batik et d'aquarelle sur soie, de gravure, de céramique et ces techniques continuent d'influencer ma peinture. J'ai aussi fréquenté avec bonheur les Beaux Arts de Toulon et Marseille... Je crée et continue d'apprendre en métissant croquis, linogravure, céramique, illustrations et peinture.\nJ'expose depuis 1996.",
+     "oeuvres": [
+      {
+       "id": "images/sylvie-serre-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-serre-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-serre-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michele-villa-rosa-evain",
+    "data": {
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Michèle Villa-Rosa-Evain",
+     "discipline": "Peinture",
+     "bio": "Autodidacte, j’explore la peinture comme un espace de liberté et d’expérimentation. Mes œuvres naissent d’une recherche constante de la matière, de la couleur et du geste. J’aime travailler à l’huile au couteau pour la force expressive qu’elle permet, jouer avec les nuances délicates du pastel, ou encore superposer les effets de l’acrylique pour créer des compositions, vivantes et sensibles. Chaque technique est pour moi un langage singulier, un moyen différent de transmettre une émotion, un souvenir, une vibration intérieure. Artiste passionnée, je me suis formée par ma pratique quotidienne, mes recherches personnelles, et la rencontre avec d’autres univers artistiques. Au fil des années j’ai eu le plaisir de présenter mes œuvres lors de différentes expositions, et événements culturels. Certaines de mes pièces ont été récompensées par des prix, reconnaissant la singularité de mon travail et ma démarche créative. Au travers de mon travail, je cherche à offrir au spectateur un voyage visuel et sensoriel. Mes toiles racontent des instants suspendus, des paysages intérieurs, ou simplement la beauté brute de la matière en mouvement.",
+     "oeuvres": [
+      {
+       "id": "images/michele-villa-rosa-evain-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michele-villa-rosa-evain-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michele-villa-rosa-evain-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "luigi-zaza",
+    "data": {
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Luigi Zaza",
+     "discipline": "Dessin",
+     "bio": "J’ai débuté ma vie professionnelle par un CAP peintre en lettres en 1979. A l’époque, les lettres se dessinaient à la main levée, puis se découpaient au cutter. Je pouvais ainsi allier ma passion et mon métier. Après un changement de cap professionnel, j’ai réalisé pendant au moins 15 ans, des décorations de Noël à la gouache sur de très nombreuses vitrines de magasins grenoblois, là où je résidais, jusqu’à ce que la technologie permette de remplacer la main humaine par des découpages informatiques. En parallèle, parce que la musique est une passion, je me suis consacré au chant et à la guitare dans de nombreuses formations artistiques. Au départ, surtout de la variété française ou étrangère, puis du bel canto. Ce parcours a duré 30 ans. Fin mai 2019, à 56 ans, ma vie a basculé. Une malformation dans mon cerveau gauche s’est rompue et je suis resté hémiplégique à droite et aphasique. Grâce à la rééducation, j’ai pu récupérer partiellement certaines capacités, mais pas ma main droite, ni le chant, ni la guitare.\nJ’ai donc travaillé pour développer ma main gauche, tout d’abord pour écrire et signer, puis peu à peu pour dessiner, à partir de mi-2021. En juin 2022, à la veille de mon déménagement pour le Var, j’ai participé à un concours de dessins et peinture à Eybens dans l’Isère. Il fallait réaliser sur place en 4 heures, une œuvre à partir d’une carte postale choisie juste avant le début du concours. J’ai reçu le premier prix pour un dessin au pastel. A noter que le jury n’a découvert ma condition d’handicapé qu’au moment de la remise des prix. Aujourd’hui, en retraite pour invalidité, je crée régulièrement des dessins (fusain, pastels secs, gras) et peintures (encre de chine, aquarelle, acrylique et huile) commandées par des particuliers. Depuis juillet 2021, date de mon premier dessin suite à mon AVC hémorragique, je comptabilise une cinquantaine d’œuvres à mon actif. Je me suis spécialisé dans le portrait animalier, surtout aux pastels secs, mais je mélange parfois différentes techniques, au gré de mon ressenti. Je suis inscrit dans une association, « le petit peintre » sur Hyères, pour développer mon apprentissage.",
+     "oeuvres": [
+      {
+       "id": "images/luigi-zaza-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/luigi-zaza-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/luigi-zaza-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "colette-remy",
+    "data": {
+     "accroche": "Cartes en « iris folding »",
+     "ville": "Hyères",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Colette Rémy",
+     "discipline": "Créatrice",
+     "bio": "Je suis créatrice de cartes de voeux. la technique IRIS FOLDING a l 'origine est réalisée avec du papier mais j 'utilise du tissus car le rendu est plus beau et en 3D passion dévorante depuis 12 ans. Avec mes 350 tissus différents je réalise des cartes très variées et originales. je fais des démonstrations sur mon stand à chaque exposition.",
+     "oeuvres": [
+      {
+       "id": "images/colette-remy-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/colette-remy-f27-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/colette-remy-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dominique-gaudrey",
+    "data": {
+     "accroche": "",
+     "ville": "Toulon",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Dominique Gaudrey",
+     "discipline": "Créateur",
+     "bio": "",
+     "oeuvres": [
+      {
+       "id": "images/dominique-gaudrey-f27-1.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michele-henriet",
+    "data": {
+     "accroche": "",
+     "ville": "Solliès-Pont",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Michèle Henriet",
+     "discipline": "Créatrice",
+     "bio": "",
+     "oeuvres": [
+      {
+       "id": "images/michele-henriet-f27-1.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "nicole-jouvelier",
+    "data": {
+     "accroche": "",
+     "ville": "Hyères",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Nicole Jouvelier",
+     "discipline": "Bijoux",
+     "bio": "",
+     "oeuvres": [
+      {
+       "id": "images/nicole-jouvelier-f27-1.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christine-suissia",
+    "data": {
+     "accroche": "",
+     "ville": "",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1796741000000,
+     "nom": "Christine Suissia",
+     "discipline": "Photographie",
+     "bio": "",
+     "oeuvres": [
+      {
+       "id": "images/christine-suissia-f27-1.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   }
+  ]
  }
 ]
