@@ -3234,17 +3234,6 @@
    },
    {
     "col": "artistes",
-    "id": "sophie-brault",
-    "data": {
-     "email": "",
-     "tel": "",
-     "instagram": "",
-     "facebook": "",
-     "lien": ""
-    }
-   },
-   {
-    "col": "artistes",
     "id": "svetlana-ivanenko",
     "data": {
      "email": "",
@@ -3407,6 +3396,17 @@
      "texte": "Première exposition collective de l'association à Sanary-sur-Mer : trente-deux artistes et près de cent cinquante œuvres à l'Espace Saint-Nazaire (8, rue Joseph Courrau), avec la Ville de Sanary. Peintures, sculptures, photographies, céramiques et verreries, du figuratif à l'abstrait. Ouvert du mardi au dimanche, de 10 h à 12 h 30 et de 14 h à 18 h 30.",
      "photoId": "images/actu-sanary.jpg"
     }
+   }
+  ]
+ },
+ {
+  "id": "2026-12-09-retrait-brault",
+  "titre": "Retrait de la fiche de Sophie Brault (droit à l'image)",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "sophie-brault",
+    "supprimer": true
    }
   ]
  }
