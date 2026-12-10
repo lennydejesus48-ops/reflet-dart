@@ -396,7 +396,7 @@ body.edition [data-texte]:focus { outline: 2px solid var(--sable); background: #
     </nav>
     <div class="entete-actions">
       <a href="#form-contact" class="btn btn-contour btn-petit btn-soutenir">Nous contacter</a>
-      <button class="btn btn-petit" id="btn-compte" type="button">Se connecter</button>
+      <button class="btn btn-petit" id="btn-compte" type="button" hidden>Espace admin</button>
     </div>
   </div>
 </header>
@@ -541,14 +541,14 @@ body.edition [data-texte]:focus { outline: 2px solid var(--sable); background: #
         <h3>Nous écrire</h3>
         <div class="ligne-2">
           <div class="champ"><label for="ct-nom">Nom et prénom *</label><input id="ct-nom" required maxlength="80" autocomplete="name"></div>
-          <div class="champ"><label for="ct-artiste">Nom d'artiste</label><input id="ct-artiste" maxlength="80"></div>
+          <div class="champ"><label for="ct-artiste" id="ct-artiste-label">Nom d'artiste</label><input id="ct-artiste" maxlength="80"></div>
         </div>
         <div class="ligne-2">
           <div class="champ"><label for="ct-email">E-mail *</label><input id="ct-email" type="email" required maxlength="120" autocomplete="email"></div>
           <div class="champ"><label for="ct-tel">Téléphone</label><input id="ct-tel" type="tel" maxlength="30" autocomplete="tel"></div>
         </div>
         <div class="champ"><label for="ct-motif">Vous souhaitez…</label>
-          <select id="ct-motif"><option>Nous contacter</option><option>Devenir membre</option></select></div>
+          <select id="ct-motif"><option>Nous contacter</option><option>Écrire à un artiste</option><option>Devenir membre</option></select></div>
         <div class="champ"><label for="ct-message">Votre message *</label><textarea id="ct-message" required maxlength="2000" placeholder="Quelques mots sur vous et la raison de votre message"></textarea></div>
         <!-- Piège anti-robots : invisible pour les humains, les robots le remplissent -->
         <div class="piege" aria-hidden="true"><label for="ct-site">Ne pas remplir</label><input id="ct-site" tabindex="-1" autocomplete="off"></div>
@@ -597,7 +597,7 @@ body.edition [data-texte]:focus { outline: 2px solid var(--sable); background: #
       </div>
     </div>
     <div class="pied-bas">
-      <span>© <span id="annee"></span> Reflets d'Art. Tous droits réservés.</span> <a href="artistes.html">Liste de tous les artistes</a> · <a href="confidentialite.html">Mentions légales et confidentialité</a>
+      <span>© <span id="annee"></span> Reflets d'Art. Tous droits réservés.</span> <a href="artistes.html">Liste de tous les artistes</a> · <a href="confidentialite.html">Mentions légales et confidentialité</a> · <a href="#admin" id="lien-admin">Admin</a>
       <div class="reseaux" id="reseaux"></div>
     </div>
   </div>
@@ -626,8 +626,6 @@ body.edition [data-texte]:focus { outline: 2px solid var(--sable); background: #
         <div class="champ"><label for="a-ville">Ville</label><input id="a-ville" maxlength="60"></div>
       </div>
       <p class="aide">Par choix de l'association, aucune coordonnée d'artiste (téléphone, e-mail, site, réseaux) n'est publiée : les visiteurs contactent les artistes via le site.</p>
-      <div class="champ" id="champ-compte"><label for="a-compte">E-mail du compte de l'artiste sur le site (privé)</label><input id="a-compte" type="email" placeholder="adresse avec laquelle l'artiste s'est inscrit">
-        <span class="aide">L'artiste pourra modifier sa fiche et voir ses likes et ses messages. Cette adresse n'est pas affichée sur le site.</span></div>
       <div class="champ"><label for="a-bio">Présentation complète</label><textarea id="a-bio" maxlength="3000"></textarea></div>
       <div class="champ">
         <label for="a-photo">Photo de l'artiste (portrait)</label>
@@ -720,15 +718,10 @@ body.edition [data-texte]:focus { outline: 2px solid var(--sable); background: #
   <div class="modal" style="width:min(460px,100%)">
     <button class="fermer" data-fermer aria-label="Fermer">×</button>
     <form class="modal-contenu formulaire" id="form-connexion">
-      <h2 id="c-titre">Se connecter</h2>
-      <div class="onglets">
-        <button type="button" class="btn btn-contour btn-petit actif" id="c-onglet-connexion">J'ai un compte</button>
-        <button type="button" class="btn btn-contour btn-petit" id="c-onglet-inscription">Créer un compte</button>
-      </div>
+      <h2 id="c-titre">Espace administrateur</h2>
       <div class="champ"><label for="c-email">E-mail</label><input id="c-email" type="email" required autocomplete="email"></div>
       <div class="champ"><label for="c-mdp">Mot de passe</label><input id="c-mdp" type="password" required minlength="6" autocomplete="current-password"></div>
-      <p class="aide" id="c-aide">Un compte permet de liker les artistes et de leur écrire.</p>
-      <p class="aide">En créant un compte, vous acceptez les <a href="confidentialite.html#conditions" target="_blank">conditions d'utilisation</a> et la <a href="confidentialite.html#confidentialite" target="_blank">politique de confidentialité</a>.</p>
+      <p class="aide" id="c-aide">Accès réservé à l'administration du site.</p>
       <p class="erreur" id="c-erreur"></p>
       <div class="boutons-form">
         <button type="button" class="btn btn-contour" id="c-oubli">Mot de passe oublié</button>
@@ -813,8 +806,7 @@ const DISCIPLINES = {
 
 const $ = (id) => document.getElementById(id);
 let db = null, peutGerer = false;
-let utilisateur = null, monArtisteId = null; // compte connecté et fiche reliée (artiste)
-let mesLikes = new Set(), arretLikes = null;    // artistes likés par le compte connecté
+let utilisateur = null; // compte connecté (administrateur uniquement)
 let artistes = [], actus = [], actusBrutes = [];
 const trierActus = (l) => l.sort((a, b) => (b.debut || "").localeCompare(a.debut || "")); // la plus récente en premier
 // Les noms sont saisis « Prénom Nom » : on les affiche « Nom Prénom » et on range par nom de famille.
@@ -972,13 +964,11 @@ async function envoyerPhoto(image, ancienId) {
 function afficherFiltres() {
   const presentes = new Set(artistes.map((a) => a.discipline));
   const liste = ["Toutes", ...Object.keys(DISCIPLINES).filter((d) => presentes.has(d))];
-  // Filtre « Mes favoris » pour les visiteurs connectés
-  if (utilisateur) liste.splice(1, 0, "♥ Mes favoris");
   if (!liste.includes(filtreActif)) filtreActif = "Toutes";
   $("filtres").innerHTML = "";
   if (liste.length < 3) return; // pas de filtres s'il n'y a qu'une discipline
   liste.forEach((d) => {
-    const b = el("button", "filtre" + (d === "♥ Mes favoris" ? " favoris" : "") + (d === filtreActif ? " actif" : ""), d);
+    const b = el("button", "filtre" + (d === filtreActif ? " actif" : ""), d);
     b.setAttribute("aria-pressed", d === filtreActif);
     b.addEventListener("click", () => { filtreActif = d; afficherFiltres(); afficherArtistes(); });
     $("filtres").appendChild(b);
@@ -989,7 +979,7 @@ $("recherche").addEventListener("input", () => afficherArtistes());
 function afficherArtistes() {
   const q = $("recherche").value.trim().toLowerCase();
   const visibles = artistes.filter((a) =>
-    (filtreActif === "Toutes" || a.discipline === filtreActif || (filtreActif === "♥ Mes favoris" && mesLikes.has(a.id))) &&
+    (filtreActif === "Toutes" || a.discipline === filtreActif) &&
     (!q || [a.nom, a.discipline, a.ville, a.accroche].join(" ").toLowerCase().includes(q)));
   const g = $("grille");
   g.innerHTML = "";
@@ -997,11 +987,6 @@ function afficherArtistes() {
 
   if (!artistes.length || !visibles.length) {
     const vide = el("div", "etat");
-    if (artistes.length && filtreActif === "♥ Mes favoris" && !mesLikes.size) {
-      vide.append(el("h3", "", "Pas encore de favoris"), el("p", "", "Ouvrez la fiche d'un artiste et cliquez sur « ♡ J'aime » : il apparaîtra ici."));
-      g.appendChild(vide);
-      return;
-    }
     vide.append(el("h3", "", artistes.length ? "Aucun résultat" : "La galerie se prépare"),
       el("p", "", artistes.length ? "Essayez un autre mot ou une autre discipline."
         : peutGerer ? "Cliquez sur « + Ajouter un artiste » pour créer la première fiche." : "Les artistes arrivent très bientôt."));
@@ -1025,7 +1010,6 @@ function afficherArtistes() {
     disc.style.color = couleur;
     disc.style.filter = "brightness(.8)";
     const titre = el("h3", "", nomAffiche(a.nom));
-    if (mesLikes.has(a.id)) { const c = el("span", "coeur-carte", "♥"); c.title = "Dans vos favoris"; titre.appendChild(c); }
     tete.append(titre, disc);
 
     carte.append(visuel, tete, el("p", "accroche", sansCoordonnees(a.accroche) || a.ville || ""));
@@ -1038,9 +1022,22 @@ function afficherArtistes() {
    (aucun téléphone, e-mail ou réseau social d'artiste n'est affiché, par choix de l'association) */
 function blocContacts(a) {
   const bloc = el("div", "contacts");
+  const ecrire = el("button", "btn btn-petit", "Écrire à cet artiste");
+  ecrire.type = "button";
+  ecrire.addEventListener("click", () => ecrireA(a));
   bloc.append(el("p", "label", "Contacter l'artiste"),
-    el("p", "aide", "Pour contacter cet artiste, envoyez-lui un message avec le formulaire ci-dessous, ou écrivez à l'association depuis la page Contact."));
+    el("p", "aide", "Écrivez à l'association avec le formulaire de contact : votre message sera transmis à l'artiste."),
+    ecrire);
   return bloc;
+}
+// Ouvre le formulaire de contact, pré-rempli pour l'artiste choisi
+function ecrireA(a) {
+  fermer("modal-fiche");
+  $("ct-motif").value = "Écrire à un artiste";
+  majMotif();
+  $("ct-artiste").value = nomAffiche(a.nom);
+  $("form-contact").scrollIntoView({ behavior: "smooth" });
+  setTimeout(() => $("ct-nom").focus({ preventScroll: true }), 600);
 }
 // Retire d'un texte toute coordonnée qui permettrait de contacter l'artiste en dehors du site
 function sansCoordonnees(t) {
@@ -1067,7 +1064,6 @@ function ouvrirFiche(a) {
   if (a.accroche) { const acc = el("p", "", sansCoordonnees(a.accroche)); acc.style.cssText = "font-family:var(--serif);font-size:1.3rem;font-style:italic;margin-top:18px"; texte.appendChild(acc); }
   texte.appendChild(el("p", "bio", sansCoordonnees(a.bio) || "Présentation à venir."));
   texte.appendChild(blocContacts(a));
-  texte.appendChild(blocSocial(a));
   f.append(visuel, texte);
 
   // Galerie des œuvres
@@ -1161,13 +1157,6 @@ function ouvrirFormArtiste(a = null) {
   $("a-accroche").value = a?.accroche || "";
   $("a-ville").value = a?.ville || "";
   $("a-bio").value = a?.bio || "";
-  // Seul l'administrateur relie un compte à une fiche
-  $("champ-compte").hidden = !peutGerer;
-  $("a-compte").value = "";
-  if (peutGerer && a) {
-    db.collection("liens").where("artisteId", "==", a.id).get()
-      .then((s) => { if (!s.empty && artisteEdite === a) $("a-compte").value = s.docs[0].id; }).catch(() => {});
-  }
   $("a-apercu").hidden = !a?.photoId;
   if (a?.photoId) poser($("a-apercu"), photoDe(a));
   oeuvresForm = (a?.oeuvres || []).map((o) => ({ id: o.id, titre: o.titre || "" }));
@@ -1200,13 +1189,6 @@ $("form-artiste").addEventListener("submit", async (e) => {
     const col = db.collection("artistes");
     const ref = artisteEdite ? col.doc(artisteEdite.id) : col.doc();
     await ref.set(donnees);
-    // Administrateur : relie (ou détache) le compte de l'artiste
-    if (peutGerer) {
-      const compte = $("a-compte").value.trim().toLowerCase();
-      const anciens = await db.collection("liens").where("artisteId", "==", ref.id).get();
-      for (const d of anciens.docs) if (d.id !== compte) await d.ref.delete();
-      if (compte) await db.collection("liens").doc(compte).set({ artisteId: ref.id });
-    }
     fermer("modal-artiste");
     toast(artisteEdite ? "Fiche mise à jour" : "Artiste ajouté à la galerie");
   } catch (err) {
@@ -1417,25 +1399,15 @@ function messageErreur(zone, titre, texte) {
 }
 
 /* =========================================
-   COMPTES : connexion, inscription, rôles
+   CONNEXION : réservée à l'administrateur
+   (plus de création de compte sur le site)
    ========================================= */
 const auth = firebase.auth();
-let modeInscription = false;
-
-function changerOnglet(inscription) {
-  modeInscription = inscription;
-  $("c-onglet-inscription").classList.toggle("actif", inscription);
-  $("c-onglet-connexion").classList.toggle("actif", !inscription);
-  $("c-titre").textContent = inscription ? "Créer un compte" : "Se connecter";
-  $("c-valider").textContent = inscription ? "Créer mon compte" : "Se connecter";
-  $("c-mdp").autocomplete = inscription ? "new-password" : "current-password";
-  $("c-aide").textContent = inscription
-    ? "6 caractères minimum. Un e-mail de confirmation vous sera envoyé."
-    : "Un compte permet de liker les artistes et de leur écrire.";
+function ouvrirConnexion() {
   $("c-erreur").textContent = "";
+  ouvrir("modal-connexion");
+  $("c-email").focus();
 }
-$("c-onglet-connexion").addEventListener("click", () => changerOnglet(false));
-$("c-onglet-inscription").addEventListener("click", () => changerOnglet(true));
 
 // Traduit les erreurs de Firebase en phrases simples
 function erreurCompte(err) {
@@ -1453,14 +1425,8 @@ $("form-connexion").addEventListener("submit", async (e) => {
   const email = $("c-email").value.trim(), mdp = $("c-mdp").value;
   $("c-valider").disabled = true; $("c-erreur").textContent = "";
   try {
-    if (modeInscription) {
-      const r = await auth.createUserWithEmailAndPassword(email, mdp);
-      await r.user.sendEmailVerification();
-      toast("Compte créé : confirmez votre adresse grâce à l'e-mail reçu");
-    } else {
-      await auth.signInWithEmailAndPassword(email, mdp);
-      toast("Vous êtes connecté");
-    }
+    const r = await auth.signInWithEmailAndPassword(email, mdp);
+    if (r.user.email.toLowerCase() === ADMIN_EMAIL) toast("Connecté en tant qu'administrateur");
     fermer("modal-connexion");
     $("form-connexion").reset();
   } catch (err) { $("c-erreur").textContent = erreurCompte(err); }
@@ -1474,9 +1440,10 @@ $("c-oubli").addEventListener("click", async () => {
   catch (err) { $("c-erreur").textContent = erreurCompte(err); }
 });
 
-$("btn-compte").addEventListener("click", () => {
-  if (utilisateur) ouvrirEspace(); else { changerOnglet(false); ouvrir("modal-connexion"); $("c-email").focus(); }
-});
+$("btn-compte").addEventListener("click", () => { if (peutGerer) ouvrirEspace(); else ouvrirConnexion(); });
+// Lien discret « Admin » en bas de page, ou adresse refletsdart.fr/#admin
+$("lien-admin").addEventListener("click", (e) => { e.preventDefault(); if (peutGerer) ouvrirEspace(); else ouvrirConnexion(); });
+if (location.hash === "#admin") { history.replaceState(null, "", location.pathname + location.search); ouvrirConnexion(); }
 
 // Appelé à chaque connexion / déconnexion
 auth.onAuthStateChanged(async (u) => {
@@ -1487,25 +1454,15 @@ auth.onAuthStateChanged(async (u) => {
   }
   if (u && u.emailVerified) { try { await u.getIdToken(true); } catch {} }
   utilisateur = u;
-  monArtisteId = null;
-  // Écoute en direct les likes de ce compte (pour « Mes favoris »)
-  if (arretLikes) { arretLikes(); arretLikes = null; }
-  mesLikes = new Set();
-  if (u) {
-    arretLikes = db.collection("likes").where("uid", "==", u.uid).onSnapshot((snap) => {
-      mesLikes = new Set(snap.docs.map((d) => d.data().artisteId));
-      afficherFiltres(); afficherArtistes();
-    }, () => {});
-  }
   const verifie = !!u && u.emailVerified;
   peutGerer = verifie && u.email.toLowerCase() === ADMIN_EMAIL;
-  if (verifie && !peutGerer) {
-    try {
-      const lien = await db.collection("liens").doc(u.email.toLowerCase()).get();
-      if (lien.exists) monArtisteId = lien.data().artisteId;
-    } catch {}
+  // Un ancien compte visiteur ou artiste n'a plus accès à rien : on le déconnecte
+  if (u && !peutGerer) {
+    try { await auth.signOut(); } catch {}
+    toast("Accès réservé à l'administration du site");
+    return;
   }
-  $("btn-compte").textContent = u ? "Mon espace" : "Se connecter";
+  $("btn-compte").hidden = !peutGerer;
   document.querySelectorAll(".barre-admin").forEach((b) => b.classList.toggle("visible", peutGerer));
   $("barre-proprio").classList.toggle("visible", peutGerer);
   // Redessine tout avec les bons boutons
@@ -1513,55 +1470,6 @@ auth.onAuthStateChanged(async (u) => {
   if (peutGerer) { verifierImport(); verifierMisesAJour(); }
 });
 
-/* =========================================
-   LIKES ET MESSAGES (sur la fiche artiste)
-   ========================================= */
-function blocSocial(a) {
-  const bloc = el("div", "zone-social");
-  if (!utilisateur) {
-    const lien = el("button", "btn btn-contour btn-petit", "Se connecter pour liker ou écrire à l'artiste");
-    lien.addEventListener("click", () => { fermer("modal-fiche"); changerOnglet(false); ouvrir("modal-connexion"); });
-    bloc.appendChild(lien);
-    return bloc;
-  }
-  // Bouton « J'aime » : un seul like par compte et par artiste
-  const idLike = a.id + "_" + utilisateur.uid;
-  const like = el("button", "btn btn-contour btn-petit btn-like", "♡ J'aime");
-  let aime = false;
-  const majLike = () => { like.classList.toggle("aime", aime); like.textContent = aime ? "♥ J'aime" : "♡ J'aime"; };
-  db.collection("likes").doc(idLike).get().then((d) => { aime = d.exists; majLike(); }).catch(() => {});
-  like.addEventListener("click", async () => {
-    like.disabled = true;
-    try {
-      if (aime) await db.collection("likes").doc(idLike).delete();
-      else await db.collection("likes").doc(idLike).set({ artisteId: a.id, uid: utilisateur.uid, email: utilisateur.email, date: Date.now() });
-      aime = !aime; majLike();
-    } catch { toast("Action impossible pour le moment"); }
-    like.disabled = false;
-  });
-  bloc.appendChild(like);
-
-  // Formulaire de message
-  const form = el("form", "formulaire");
-  const label = el("label", "label", "Écrire à " + a.nom);
-  const zone = el("textarea"); zone.maxLength = 2000; zone.required = true; zone.placeholder = "Votre message (l'artiste verra votre e-mail pour vous répondre)";
-  const envoyer = el("button", "btn btn-petit", "Envoyer le message"); envoyer.type = "submit";
-  // Transparence : l'association peut lire les messages
-  const info = el("p", "aide", "Votre message est transmis à l'artiste par l'association Reflets d'Art, qui peut aussi le lire. Votre e-mail est communiqué pour qu'on puisse vous répondre.");
-  form.append(label, zone, info, envoyer);
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    if (!utilisateur.emailVerified) { toast("Confirmez d'abord votre e-mail (lien reçu à l'inscription)"); return; }
-    envoyer.disabled = true;
-    try {
-      await db.collection("messages").add({ artisteId: a.id, artisteNom: a.nom, uid: utilisateur.uid, email: utilisateur.email, texte: zone.value.trim(), date: Date.now() });
-      zone.value = ""; toast("Message envoyé à " + a.nom);
-    } catch { toast("L'envoi a échoué"); }
-    envoyer.disabled = false;
-  });
-  bloc.appendChild(form);
-  return bloc;
-}
 
 /* =========================================
    MON ESPACE : visiteur, artiste ou administrateur
@@ -1588,60 +1496,23 @@ function itemMessage(m) {
 async function ouvrirEspace() {
   const z = $("espace");
   z.innerHTML = "";
-  z.append(el("h2", "", "Mon espace"), el("p", "aide", "Connecté avec " + utilisateur.email));
-  if (!utilisateur.emailVerified) {
-    const p = el("p", "erreur", "Votre adresse n'est pas encore confirmée : cliquez sur le lien reçu par e-mail, puis rechargez la page.");
-    const renvoyer = el("button", "btn btn-contour btn-petit", "Renvoyer l'e-mail de confirmation");
-    renvoyer.addEventListener("click", async () => { try { await utilisateur.sendEmailVerification(); toast("E-mail renvoyé"); } catch { toast("Réessayez plus tard"); } });
-    z.append(p, renvoyer);
-  }
+  z.append(el("h2", "", "Espace admin"), el("p", "aide", "Connecté avec " + utilisateur.email));
   ouvrir("modal-espace");
-  // Mes artistes favoris (cliquer ouvre la fiche)
-  const favoris = artistes.filter((x) => mesLikes.has(x.id));
-  z.appendChild(el("h3", "", "Mes artistes favoris"));
-  const zf = el("div", "liste-favoris");
-  if (!favoris.length) zf.appendChild(el("p", "aide", "Aucun pour l'instant : cliquez sur « ♡ J'aime » dans la fiche d'un artiste."));
-  favoris.forEach((x) => {
-    const b = el("button", "btn btn-contour btn-petit", "♥ " + nomAffiche(x.nom));
-    b.addEventListener("click", () => { fermer("modal-espace"); ouvrirFiche(x); });
-    zf.appendChild(b);
-  });
-  z.appendChild(zf);
   try {
-    if (monArtisteId) {
-      const fiche = artistes.find((x) => x.id === monArtisteId);
-      if (fiche) {
-        const modif = el("button", "btn btn-petit", "Modifier ma fiche");
-        modif.addEventListener("click", () => { fermer("modal-espace"); ouvrirFormArtiste(fiche); });
-        z.appendChild(modif);
-      }
-      const [likes, msgs] = await Promise.all([
-        db.collection("likes").where("artisteId", "==", monArtisteId).get(),
-        db.collection("messages").where("artisteId", "==", monArtisteId).get()
-      ]);
-      z.append(el("h3", "", "Mes likes"), el("p", "compteur", String(likes.size)));
-      z.appendChild(listeItems("Qui m'a liké", likes.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), (l) => el("div", "item", `${l.email} · ${dateCourte(l.date)}`)));
-      z.appendChild(listeItems("Mes messages", msgs.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), itemMessage));
-    } else if (peutGerer) {
-      // Demandes envoyées avec le formulaire « Nous écrire »
-      try {
-        const dem = await db.collection("demandes").get();
-        z.appendChild(listeItems("Demandes reçues (formulaire)", dem.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), (m) => {
-          const it = el("div", "item");
-          it.append(el("small", "", `${dateCourte(m.date)} · ${m.motif} · ${m.nom}${m.artiste ? " (" + m.artiste + ")" : ""} · ${m.email}${m.tel ? " · " + m.tel : ""}`), el("p", "", m.texte));
-          const rep = el("a", "", "Répondre par e-mail"); rep.href = "mailto:" + m.email + "?subject=" + encodeURIComponent("Reflets d'Art");
-          it.appendChild(rep);
-          return it;
-        }));
-      } catch {}
-      const [likes, msgs] = await Promise.all([db.collection("likes").get(), db.collection("messages").get()]);
-      z.append(el("h3", "", "Likes sur tout le site"), el("p", "compteur", String(likes.size)));
-      z.appendChild(listeItems("Tous les messages", msgs.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), itemMessage));
-    } else {
-      const msgs = await db.collection("messages").where("uid", "==", utilisateur.uid).get();
-      z.appendChild(listeItems("Messages que j'ai envoyés", msgs.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), itemMessage));
-    }
-  } catch { z.appendChild(el("p", "erreur", "Impossible de charger vos informations pour le moment.")); }
+    // Demandes envoyées avec le formulaire « Nous écrire » (dont les messages pour les artistes)
+    const dem = await db.collection("demandes").get();
+    z.appendChild(listeItems("Demandes reçues (formulaire)", dem.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), (m) => {
+      const it = el("div", "item");
+      const pour = m.motif === "Écrire à un artiste" ? ` · pour ${m.artiste || "?"}` : (m.artiste ? " (" + m.artiste + ")" : "");
+      it.append(el("small", "", `${dateCourte(m.date)} · ${m.motif} · ${m.nom}${pour} · ${m.email}${m.tel ? " · " + m.tel : ""}`), el("p", "", m.texte));
+      const rep = el("a", "", "Répondre par e-mail"); rep.href = "mailto:" + m.email + "?subject=" + encodeURIComponent("Reflets d'Art");
+      it.appendChild(rep);
+      return it;
+    }));
+    // Anciens messages envoyés depuis les fiches (avant la suppression des comptes)
+    const msgs = await db.collection("messages").get();
+    if (!msgs.empty) z.appendChild(listeItems("Anciens messages aux artistes", msgs.docs.map((d) => d.data()).sort((a, b) => b.date - a.date), itemMessage));
+  } catch { z.appendChild(el("p", "erreur", "Impossible de charger les demandes pour le moment.")); }
   const sortir = el("button", "btn btn-contour btn-petit", "Se déconnecter");
   sortir.style.marginTop = "18px";
   sortir.addEventListener("click", async () => { await auth.signOut(); fermer("modal-espace"); toast("Vous êtes déconnecté"); });
@@ -1685,6 +1556,14 @@ $("btn-import").addEventListener("click", async () => {
    FORMULAIRE DE CONTACT (visiteurs, sans compte)
    ========================================= */
 const ouvertureContact = Date.now();
+// « Écrire à un artiste » : la case du nom d'artiste devient « Artiste à contacter »
+function majMotif() {
+  const pourArtiste = $("ct-motif").value === "Écrire à un artiste";
+  $("ct-artiste-label").textContent = pourArtiste ? "Artiste à contacter *" : "Nom d'artiste";
+  $("ct-artiste").required = pourArtiste;
+  $("ct-artiste").placeholder = pourArtiste ? "Nom de l'artiste" : "";
+}
+$("ct-motif").addEventListener("change", majMotif);
 $("form-contact").addEventListener("submit", async (e) => {
   e.preventDefault();
   // Anti-spam : un robot remplit le champ piège ou envoie en moins de 3 secondes
@@ -1697,8 +1576,9 @@ $("form-contact").addEventListener("submit", async (e) => {
       email: $("ct-email").value.trim(), tel: $("ct-tel").value.trim(),
       motif: $("ct-motif").value, texte: $("ct-message").value.trim(), date: Date.now()
     });
-    $("form-contact").reset();
-    toast("Merci, votre message a bien été envoyé à l'association");
+    const pour = $("ct-motif").value === "Écrire à un artiste" ? $("ct-artiste").value.trim() : "";
+    $("form-contact").reset(); majMotif();
+    toast(pour ? "Merci, votre message sera transmis à " + pour : "Merci, votre message a bien été envoyé à l'association");
   } catch { $("ct-erreur").textContent = "L'envoi a échoué. Écrivez-nous directement à " + $("txt-email").textContent.trim() + "."; }
   btn.disabled = false;
 });
