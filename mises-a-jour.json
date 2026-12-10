@@ -3409,5 +3409,148 @@
     "supprimer": true
    }
   ]
+ },
+ {
+  "id": "2026-12-10-fiches-jm",
+  "titre": "Fiches de Pascal Cléry, Hélène Icard, Christiane Tacussel (mises à jour) et Fabrice Finet (nouveau)",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "pascal-clery",
+    "data": {
+     "discipline": "Sculpture",
+     "accroche": "Sculpteur autodidacte, il travaille l'inox 316 L et le bronze depuis plus de vingt ans.",
+     "bio": "Sculpteur contemporain autodidacte, Pascal Cléry travaille l’inox 316 L et le bronze depuis plus de vingt ans. Chaque œuvre naît d’un dialogue entre la matière brute et l’émotion, façonnée à la main, pièce unique.\n\n« Le métal n'est pas un matériau froid, c'est un langage vivant, celui de la lumière et du mouvement. »",
+     "oeuvres": [
+      {
+       "id": "images/pascal-clery-f28-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pascal-clery-f28-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pascal-clery-f28-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pascal-clery-f28-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pascal-clery-f28-5.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pascal-clery-f28-6.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pascal-clery-f28-7.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pascal-clery-f28-8.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pascal-clery-f28-9.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "helene-icard",
+    "data": {
+     "discipline": "Peinture",
+     "accroche": "Peintre et sculptrice : couleurs vives, matières et contrastes inspirés de l'Afrique.",
+     "bio": "J’ai commencé mon parcours artistique par l’aquarelle, en Afrique de l’Ouest, il y a 35 ans. J’ai ensuite fréquenté plusieurs ateliers à Paris : aquarelle, peinture acrylique, peinture à l’huile et ensuite atelier de dessin et de gravure auprès d’un artiste bulgare.\n\nJe me suis nourrie pendant toutes ces années de l’enseignement de ces différents artistes pour enfin trouver ma voie. Les couleurs vives, les matières douces ou rugueuses et les contrastes me rappellent l’Afrique et ses habitants, sa culture. La première émotion que je désire faire naître chez le spectateur est celle des oppositions, des différences qui se dissolvent dans son regard.\n\nTout naturellement et en parallèle, j’ai eu le besoin de me confronter au modelage en utilisant toute sorte de matériaux pour aller plus loin dans l’étude de la matière, du vide, du plein, où là encore le spectateur est convoqué pour devenir acteur et participer à la construction de l’œuvre en créant autant de liens qu’il peut en exister.\n\nPlusieurs expositions collectives et individuelles, en Guinée, à Paris et dans le Var, ont ponctué mon parcours. Quelques prix ont ajouté un certain plaisir lorsque je doutais.",
+     "oeuvres": [
+      {
+       "id": "images/helene-icard-f28-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/helene-icard-f28-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/helene-icard-f28-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/helene-icard-f28-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/helene-icard-f28-5.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christiane-tacussel",
+    "data": {
+     "discipline": "Peinture",
+     "accroche": "Portraits à l'huile qui explorent la force intérieure et la fragilité des femmes.",
+     "bio": "Peintre autodidacte, je dessine depuis toujours et me suis très vite investie dans la peinture à l'huile en travaillant dans divers ateliers. Ma peinture explore la force intérieure et la fragilité des femmes à travers le portrait. J'accorde une place centrale au regard, miroir de l'intensité émotionnelle et de l'intériorité, qui devient le point de rencontre entre le sujet et le spectateur.\n\nEntre réalisme et expression contemporaine, je cherche à capter ce qui dépasse une simple apparence : une émotion suspendue, une histoire implicite, une présence singulière.",
+     "oeuvres": [
+      {
+       "id": "images/christiane-tacussel-f28-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/christiane-tacussel-f28-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/christiane-tacussel-f28-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/christiane-tacussel-f28-4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "fabrice-finet",
+    "data": {
+     "nom": "Fabrice Finet",
+     "discipline": "Peinture",
+     "accroche": "L'architecture et le paysage urbain comme vecteurs d'émotion.",
+     "ville": "",
+     "bio": "Ma démarche artistique s’inscrit dans une exploration de l’architecture et du paysage urbain comme vecteurs d’émotion. Je considère la ville non pas comme un simple décor fonctionnel, mais comme un espace chargé de mémoire, de tension et de silence. Les bâtiments, les lignes, les perspectives et les volumes deviennent des éléments narratifs à part entière, capables de susciter chez le spectateur une sensation de solitude, de contemplation ou de joie.\n\nLes lignes structurées, les jeux d’ombre et de lumière, ainsi que les contrastes de matière participent à instaurer une atmosphère particulière, presque cinématographique. Le paysage urbain devient alors un lieu suspendu, hors du temps, invitant le visiteur à ralentir et à projeter ses propres émotions dans l’image.\n\nÀ travers cette démarche, mon objectif n’est pas de décrire la ville de manière réaliste, mais de provoquer une expérience émotionnelle. Je cherche à créer un dialogue silencieux entre l’œuvre et le visiteur, où chacun peut ressentir, interpréter et habiter l’image selon sa propre sensibilité.",
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "oeuvres": [
+      {
+       "id": "images/fabrice-finet-f28-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/fabrice-finet-f28-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/fabrice-finet-f28-3.jpg",
+       "titre": ""
+      }
+     ],
+     "creeLe": 1796922000000
+    }
+   }
+  ]
  }
 ]
