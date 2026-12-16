@@ -3552,5 +3552,274 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-16-fiches-jm",
+  "titre": "Fiches : Costes et Seghetto (mises à jour), Millet, Salvador, François, Dubost, Kontolios (nouveaux)",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "sylvie-seghetto",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/sylvie-seghetto-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-seghetto-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-seghetto-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-seghetto-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-seghetto-5.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-seghetto-6.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-seghetto-7.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-seghetto-f29-8.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/sylvie-seghetto-f29-9.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "marie-claire-costes",
+    "data": {
+     "discipline": "Peinture",
+     "accroche": "Peintre de la région toulonnaise, elle travaille le pointillisme à l'acrylique et au Posca.",
+     "bio": "Artiste peintre, originaire de la région toulonnaise, je développe un travail autour du pointillisme. Je réalise mes œuvres à partir de mon imagination, guidée par les émotions, les formes et les couleurs, tout en explorant des thèmes intimistes.\n\nEn tant qu’artiste, partager mon univers est essentiel, établir un lien avec le ressenti de chacun est nécessaire, et évoluer avec humilité est fondamental pour donner un sens à mon art. Je travaille principalement avec de la peinture acrylique, avec des Posca, sur des toiles coton ou cartons entoilés, sur papier et sur bois.",
+     "oeuvres": [
+      {
+       "id": "images/marie-claire-costes-f29-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/marie-claire-costes-f29-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/marie-claire-costes-f29-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/marie-claire-costes-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/marie-claire-costes-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/marie-claire-costes-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "erick-millet",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797415000000,
+     "nom": "Erick Millet",
+     "discipline": "Peinture",
+     "ville": "",
+     "accroche": "Peintre de la mer : navires de légende et scènes maritimes à l'acrylique.",
+     "bio": "Originaire de Bretagne et de Normandie, Erick Millet consacre sa pratique artistique à la célébration du patrimoine maritime. Bien qu'il se définisse comme autodidacte, son œuvre témoigne d'une maîtrise rigoureuse de la peinture acrylique, qu'il utilise pour immortaliser des navires de légende et des scènes de mer en mouvement. Ses compositions explorent aussi bien l'histoire navale, comme lors de ses hommages aux 400 ans de la Marine Nationale, que des instants de navigation vécus, notamment à bord du Belem.\n\nSa technique repose sur un travail direct de la matière. Erick Millet privilégie le pinceau pour la précision des gréements, mais utilise volontiers ses doigts pour façonner les glacis ou sculpter l'épaisseur des vagues. L'usage de blancs vifs en fin de processus permet de traduire l'énergie de l'écume et la lumière changeante des flots. Cette approche instinctive et physique de la peinture lui permet de relever le défi constant de représenter une mer en furie ou les détails complexes d'un pont de voilier.\n\nReconnu par de nombreuses distinctions internationales, le travail d'Erick Millet dépasse le cadre de la toile pour entrer en résonance avec la littérature. Ses peintures inspirent régulièrement des poètes, dont les textes accompagnent ses propres recueils d'œuvres. Cette dimension poétique et narrative ancre sa pratique dans une démarche de partage émotionnel, où chaque tableau devient une invitation à l'évasion et à la contemplation du monde marin.",
+     "oeuvres": [
+      {
+       "id": "images/erick-millet-f29-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/erick-millet-f29-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/erick-millet-f29-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/erick-millet-f29-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/erick-millet-f29-5.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christine-salvador",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797415000000,
+     "nom": "Christine Salvador",
+     "discipline": "Céramique",
+     "ville": "Cuers",
+     "accroche": "Céramiste autodidacte : sculptures, personnages et pièces décoratives en raku.",
+     "bio": "Ma passion pour la création et les métiers d'art remonte à une quarantaine d'années, lorsque j'ai suivi, en candidate libre, des cours aux Beaux-Arts de Toulon. J'ai découvert et appris les bases de la céramique, le tournage et la préparation des émaux.\n\nAujourd'hui à la retraite, mon atelier est mon espace de liberté et d'expression. Je réalise des sculptures, des personnages et des pièces décoratives, surtout en raku, avec le plaisir de créer et l'envie de donner vie à la matière.\n\nLa céramique est bien plus qu'un loisir, c'est une passion qui m'accompagne depuis des années et m'anime chaque jour.",
+     "oeuvres": [
+      {
+       "id": "images/christine-salvador-f29-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/christine-salvador-f29-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/christine-salvador-f29-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "jean-pierre-francois",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797415000000,
+     "nom": "Jean-Pierre François",
+     "discipline": "Art du bois",
+     "ville": "",
+     "accroche": "Tourneur sur bois.",
+     "bio": "Tourneur sur bois.",
+     "oeuvres": [
+      {
+       "id": "images/jean-pierre-francois-f29-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/jean-pierre-francois-f29-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/jean-pierre-francois-f29-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/jean-pierre-francois-f29-4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "josette-dubost",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797415000000,
+     "nom": "Josette Dubost",
+     "discipline": "Peinture",
+     "ville": "Puget-Ville",
+     "accroche": "Peintre à Puget-Ville.",
+     "bio": "",
+     "oeuvres": [
+      {
+       "id": "images/josette-dubost-f29-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/josette-dubost-f29-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/josette-dubost-f29-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/josette-dubost-f29-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/josette-dubost-f29-5.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/josette-dubost-f29-6.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christian-kontolios",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797415000000,
+     "nom": "Christian Kontolios",
+     "discipline": "Peinture",
+     "ville": "",
+     "accroche": "Peintre autodidacte, de l'aquarelle à l'huile.",
+     "bio": "Ingénieur dans l'industrie de 1984 à 2023, je suis peintre amateur autodidacte. J'ai suivi la progression suivante : aquarelles (environ 30 œuvres), pastels (une quinzaine d'œuvres), acryliques (30 œuvres) et huiles (53 œuvres).\n\nDepuis 2023, à la retraite, je peins énormément.\n\n2015 : cours de peinture avec Jean Carero à La Valette.\n2022-2023 : cours de peinture avec Magali Dulac à Toulon.",
+     "oeuvres": [
+      {
+       "id": "images/christian-kontolios-f29-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/christian-kontolios-f29-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/christian-kontolios-f29-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   }
+  ]
  }
 ]
