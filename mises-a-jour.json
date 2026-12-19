@@ -3821,5 +3821,314 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-19-fiches-jm",
+  "titre": "Fiches : Février, Henry, Tron, Vlachopoulos (mises à jour), Amani, Cardot, Effler, Margaillan-Buffi, Obitz (nouveaux)",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "saliha-amani",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797704000000,
+     "nom": "Saliha Amani",
+     "discipline": "Peinture",
+     "ville": "",
+     "accroche": "Peintre à l'huile et au couteau : Provence, mer, nature et fleurs.",
+     "bio": "Née en 1966 à Oued Fragha, en Algérie, je dessine depuis l'âge de 6 ans. J'ai découvert la peinture à mon arrivée à Marseille, à la fin des années 80. J'ai ensuite fréquenté différents ateliers dès 1989. Mon mentor, François Gavazzi, m'a appris à travailler au couteau et à mélanger les couleurs. Je peins à l'huile sur toile, en grands et petits formats. Mon style est moderne et instinctif, et je peins ce que je ressens plus que ce que je vois. Mes thèmes favoris sont les paysages de Provence, la mer, la nature, les natures mortes, les fleurs et le sport. J'expose dans de nombreux salons depuis 1999. J'ai reçu le premier prix du public à Aix-en-Provence en 2000. Je suis aussi intervenue pendant plusieurs années dans des collèges et lycées pour sensibiliser les jeunes à l'art.",
+     "oeuvres": []
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "michel-cardot",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797704000000,
+     "nom": "Michel Cardot",
+     "discipline": "Photographie",
+     "ville": "",
+     "accroche": "Photographe autodidacte, entre abstraction et regard figuratif sur le quotidien.",
+     "bio": "Je m'appelle Michel CARDOT. Originaire de l'Allier, j'habite la région lyonnaise depuis plus de vingt ans. Autodidacte, je me suis formé principalement en club, animé par des professionnel(le)s. La photographie est arrivée dans ma vie le jour où mon père m'a confié son Kodak « Retinette » (diapos) pour prendre les souvenirs de vacances de la famille. Depuis, elle est devenue mon mode d'expression privilégié. Aujourd'hui, ma démarche se déploie sur deux univers et un espace de travail.\n\nMon travail n'a pas pour but de témoigner de notre époque. Je ne cherche pas à montrer. Je donne à voir. Ma source d'inspiration : le quotidien au quotidien. Ma démarche s'inscrit dans deux directions : d'une part « voir le monde autrement » à travers un travail sur l'Abstraction, d'autre part partager le « là où se porte mon regard ou mes pensées » à travers un travail figuratif. Mon approche est avant tout graphique. Mes photographies sont le fruit d'une alchimie entre ce que je vois dans mon environnement et ce que j'en ressens. Elles laissent une place importante à l’interprétation du Regardeur.",
+     "oeuvres": [
+      {
+       "id": "images/michel-cardot-f30-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michel-cardot-f30-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michel-cardot-f30-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michel-cardot-f30-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michel-cardot-f30-5.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/michel-cardot-f30-6.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "dominique-effler",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797704000000,
+     "nom": "Dominique Effler",
+     "discipline": "Peinture",
+     "ville": "La Seyne-sur-Mer",
+     "accroche": "Peintre abstraite : couleur, formes et mouvement à l'acrylique.",
+     "bio": "Elle peint depuis l’âge de 16 ans. Elle a suivi des cours aux Beaux-arts de Besançon puis à La Seyne sur mer où elle réside actuellement. Après des débuts plus figuratifs en peinture à l’huile, elle s’est dirigée principalement vers l’acrylique et le choix de l’abstrait où chacun de ses tableaux joue avec la couleur, les formes et le mouvement afin de provoquer l’émotion et le dialogue avec le regardeur.\n\nAprès quelques expositions de jeunesse en Franche-Comté et dans le Doubs, ses premières expositions personnelles ont eu lieu à La Seyne sur mer dès 2014 avec en novembre 2024 un petit retour en Franche-Comté où son travail a été fort apprécié. Elle fait également partie de plusieurs associations de peintres du Var et participe à de nombreuses expositions collectives et salons en France ainsi qu’à l’étranger, Rome, Madrid, Hong Kong!",
+     "oeuvres": [
+      {
+       "id": "images/dominique-effler-f30-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dominique-effler-f30-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dominique-effler-f30-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dominique-effler-f30-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dominique-effler-f30-5.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/dominique-effler-f30-6.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "veronique-margaillan-buffi",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797704000000,
+     "nom": "Véronique Margaillan-Buffi",
+     "discipline": "Peinture",
+     "ville": "",
+     "accroche": "Art abstrait et travail de la matière, inspirés par la nature et la Méditerranée.",
+     "bio": "Originaire de Brignoles, initiée dès l’enfance à la peinture par sa mère, elle suit les cours des Beaux-Arts de Draguignan. En 2020, elle renoue avec la création et s’oriente vers l’art abstrait et le travail de la matière. Inspirée par la nature, la Méditerranée et ses voyages, elle explore les couleurs, les textures et les reliefs, ainsi que le bois naturellement sculpté par les vrillettes. « Quand la matière devient émotion… »",
+     "oeuvres": [
+      {
+       "id": "images/veronique-margaillan-buffi-f30-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/veronique-margaillan-buffi-f30-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/veronique-margaillan-buffi-f30-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "nicole-obitz",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1797704000000,
+     "nom": "Nicole Obitz",
+     "discipline": "Peinture",
+     "ville": "",
+     "accroche": "Pastel, aquarelle et acrylique : les beautés de la nature.",
+     "bio": "Née en 1941, Nicole Obitz est une artiste amateur, autodidacte et touche à tout mais la peinture est un art qui l’anime depuis de longues années. Diplômée d’une école de dessin industriel, c’est à la retraite qu’elle reprend les pinceaux, les fusains, l’aquarelle, l’acrylique, le collage et plus récemment le pastel qui sont les techniques qu’elle affectionne particulièrement.\n\n« Depuis ma petite enfance, j’ai toujours eu un crayon à la main. Les années passant, je m’essaye à plusieurs techniques et notamment à l’aquarelle. Habitant la Drôme à l’époque, les sujets ne manquaient pas! Plus tard, l’acrylique m’aide à simplifier le sujet puis, après une initiation au pastel, c’est le déclic. Cette technique me comble par son efficacité à traduire ce que je ressens devant les beautés de la nature. »",
+     "oeuvres": [
+      {
+       "id": "images/nicole-obitz-f30-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/nicole-obitz-f30-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/nicole-obitz-f30-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/nicole-obitz-f30-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/nicole-obitz-f30-5.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/nicole-obitz-f30-6.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/nicole-obitz-f30-7.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "betty-fevrier",
+    "data": {
+     "accroche": "Techniques mixtes et encaustique : la matière au service de l'imaginaire.",
+     "bio": "Mon intérêt porte sur les techniques mixtes qui m’ouvrent tout un champ de recherches plastiques. Je peux associer différentes matières et médiums : poudre de marbre et mortier de ciment, chaux, cire, le tout sur toile ou sur panneaux de bois. Ce qui me passionne, c’est chercher, explorer, expérimenter pour comprendre leurs combinaisons afin de révéler mon imaginaire. La peinture à l’encaustique (cire d’abeille et pigments chauffés) ainsi que la cire froide restent ma prédilection offrant des effets inattendus. Les tableaux en collage de papiers imprimés sur plaque de gel me passionnent aussi. La nature est une grand source d’inspiration pour moi.",
+     "oeuvres": [
+      {
+       "id": "images/betty-fevrier-f30-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/betty-fevrier-f30-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/betty-fevrier-f30-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/betty-fevrier-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/betty-fevrier-2.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "christine-henry-de-saint-gervais",
+    "data": {
+     "accroche": "« Hyperréalisme symbolique » : nature, animaux et spiritualité.",
+     "bio": "Depuis l’enfance, Christine Henry explore le monde de la création. Dessin, peinture et loisirs créatifs l’accompagnent dès ses premières années. L’art est pour elle un compagnon essentiel, d’abord, diplômée « Artisan d’art » via la Chambre des Métiers du Val-de-Marne, elle a passé 10 ans comme peintre décoratrice, maîtrisant faux bois, marbres, patines, feuille d’or, glacis, trompe l’œil etc., puis naît l’envie de se consacrer pleinement à la peinture sur chevalet, portée par une passion sincère. Elle développe sa propre technique et suit sa curiosité. Elle observe les grands maîtres et s’attache au clair-obscur et à la transparence... Elle explore avec sensibilité la lumière et ses toiles vibrent de couleurs qu’elle choisit pour leur pouvoir dans des œuvres empreintes d’émotion. La nature, les animaux et la spiritualité inspirent chacune de ses œuvres, elle capture l’essence du vivant avec délicatesse. Christine s’attache à exprimer la beauté vive du monde naturel. Son travail propose une esthétique figurative réaliste voire surréaliste, mais toujours portée par une vision empreinte de sensibilité. Chaque toile traduit une recherche d’harmonie entre matière, mouvement et énergie vitale.\n\nElle définit son style comme « hyperréalisme symbolique » : entre deux mondes - passé, présent, futur - créant une sorte de virtualité plausible, un décalage poétique et onirique, un désir que le rêve prenne le pas sur la réalité. Elle expose régulièrement : expositions personnelles et collectives, salons, galeries, en France et à l’étranger.",
+     "oeuvres": [
+      {
+       "id": "images/christine-henry-de-saint-gervais-f30-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/christine-henry-de-saint-gervais-f30-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/christine-henry-de-saint-gervais-f30-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "isabelle-tron",
+    "data": {
+     "accroche": "Encres de couleur : des petits monstres dans un univers fantastique.",
+     "bio": "D’abord le noir et le blanc, fusain et craie, pour réapprendre les bases, puis je découvre la vie en couleur avec le pastel sec, et ensuite la peinture à l’huile, avec pinceaux et couteaux. Après avoir vagabondé, avec des envies de découvrir et d’apprendre d’autres activités artistiques, d’essayer d’autres matières, je suis tombée avec bonheur, il y a plus de 12 ans, dans les encres de couleur. De l’eau, de l’encre, un peu d’inspiration et beaucoup de plaisir, et voici mes monstres qui évoluent, dans leur univers fantastique, ou dans des lieux que j’affectionne, mais toujours avec une liberté dans les formes et les couleurs. Des histoires se cachent ou se devinent dans chaque dessin, des aventures à imaginer.",
+     "oeuvres": [
+      {
+       "id": "images/isabelle-tron-f30-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/isabelle-tron-f30-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/isabelle-tron-f30-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/isabelle-tron-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/isabelle-tron-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/isabelle-tron-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "trinh-vlachopoulos",
+    "data": {
+     "accroche": "Bijoux uniques en fils d'argent et d'or travaillés à la main.",
+     "bio": "J’ai effectué quelques stages chez un bijoutier et je suis avant tout autodidacte. Toutes mes créations sont pensées, dessinées puis fabriquées manuellement. Ma technique est de travailler les fils d'argent 925 ou d’or 14 cts ou plaqué argent/or de calibres différents en les « mêlant et les emmêlant » autour de pierres de gemme, perles de culture, cristal de Swarovski... pour que chaque pièce soit un modèle unique. Les pierres sont mises en valeur par un travail fin et soigné. Pour moi, créer des bijoux ne relève pas seulement de l'Art mais aussi de la Passion. Je revendique le « non assemblage » car chaque maillon, chaque anneau et chaque fermoir est fabriqué manuellement pour créer mes bijoux.",
+     "oeuvres": [
+      {
+       "id": "images/trinh-vlachopoulos-f30-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/trinh-vlachopoulos-f30-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/trinh-vlachopoulos-f30-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/trinh-vlachopoulos-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/trinh-vlachopoulos-2.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   }
+  ]
  }
 ]
