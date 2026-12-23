@@ -4143,5 +4143,179 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-23-fiches-jm",
+  "titre": "Fiches : Calloch, Robinet, Fascio, Sintes (mises à jour), Meschi-Poissy (nouvelle)",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "martine-calloch",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/martine-calloch-f31-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/martine-calloch-f31-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/martine-calloch-f31-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/martine-calloch-f31-4.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "claude-robinet",
+    "data": {
+     "oeuvres": [
+      {
+       "id": "images/claude-robinet-f31-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/claude-robinet-f31-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/claude-robinet-f31-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/claude-robinet-f27-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/claude-robinet-f27-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "alain-fascio",
+    "data": {
+     "accroche": "Ferronnier : il détourne des objets du quotidien en sculptures.",
+     "bio": "Ferronnier depuis de nombreuses années, Alain aime détourner des objets du quotidien pour leur offrir une nouvelle vie à travers des sculptures nées de son imagination. Ces dernières années, il expose ses œuvres afin de les partager avec le plus grand nombre.",
+     "oeuvres": [
+      {
+       "id": "images/alain-fascio-f31-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-fascio-f31-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-fascio-f31-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-fascio-f31-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-fascio-f31-5.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-fascio-f31-6.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/alain-fascio-f31-7.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "viviane-sintes",
+    "data": {
+     "accroche": "Peintre autodidacte à l'acrylique : paysages de brumes et de lumière.",
+     "bio": "Je suis née à Marseille. Attirée par le dessin, le graphisme, j'ai glissé progressivement vers la mise en couleurs, passant par l'aquarelle, l'huile pour enfin me fixer sur la peinture acrylique. Peintre autodidacte, j'ai tout d'abord intégré un atelier à Solliès-Pont, il y a une dizaine d'années, où quelques peintres amateurs mettaient leurs connaissances de la peinture en commun. Malgré un certain engouement pour mes toiles, lors d'expositions communes à cet atelier (Marseille, Saint-Cyr-les-Lecques, Le Beausset...), il était nécessaire que j'approfondisse ma pratique, au contact d'artistes de talent.\n\nEn 2023, j'ai adhéré à l'association Reflets d'Art. Les échanges constructifs entre peintres d'horizons et de pratiques différents m'ont permis d'évoluer et de trouver mon propre langage artistique. Depuis trois ans, j'ai pu participer à de nombreuses expositions, au sein de cette association ou en solo. Pour l'année 2026, j'ai pu présenter mes réalisations à Sanary-sur-Mer, Gémenos, Puget-Ville, Le Castellet, La Croix-Valmer, Gassin et La Londe-les-Maures.",
+     "oeuvres": [
+      {
+       "id": "images/viviane-sintes-f31-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/viviane-sintes-f31-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/viviane-sintes-f31-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/viviane-sintes-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/viviane-sintes-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/viviane-sintes-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   },
+   {
+    "col": "artistes",
+    "id": "yolande-meschi-poissy",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1798038000000,
+     "nom": "Yolande Meschi-Poissy",
+     "discipline": "Peinture",
+     "ville": "",
+     "accroche": "Une peinture de mouvements, de vibrations et de messages.",
+     "bio": "Une femme sereine qui sait traduire du bout de ses pinceaux une atmosphère de mouvements, de vibrations, de transmission de messages.",
+     "oeuvres": [
+      {
+       "id": "images/yolande-meschi-poissy-f31-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/yolande-meschi-poissy-f31-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/yolande-meschi-poissy-f31-3.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/yolande-meschi-poissy-f31-4.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/yolande-meschi-poissy-f31-5.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/yolande-meschi-poissy-f31-6.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   }
+  ]
  }
 ]
