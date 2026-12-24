@@ -4317,5 +4317,43 @@
     }
    }
   ]
+ },
+ {
+  "id": "2026-12-24-pelagalli",
+  "titre": "Nouvelle fiche : Pierrette Pelagalli",
+  "ops": [
+   {
+    "col": "artistes",
+    "id": "pierrette-pelagalli",
+    "data": {
+     "lien": "",
+     "instagram": "",
+     "facebook": "",
+     "email": "",
+     "tel": "",
+     "photoId": null,
+     "creeLe": 1798110000000,
+     "nom": "Pierrette Pelagalli",
+     "discipline": "Art du verre",
+     "ville": "",
+     "accroche": "Vitraux selon la méthode Tiffany, peinture et sculpture.",
+     "bio": "Passionnée par la création artistique depuis longtemps, j'ai d'abord suivi des études en électricité et électronique et exercé toute ma carrière en tant que technicienne chez France Télécom et Orange. Parallèlement à mon activité professionnelle, j'ai cultivé de nombreuses passions : randonnée, tennis, ainsi que les arts martiaux, où j'ai obtenu la ceinture noire 2e dan en karaté.\n\nMon réel parcours artistique débute en 2001 avec la peinture. Je découvre ensuite le vitrail en 2009, le modelage en 2017 et par la suite l'aquarelle. Ma spécialité et ma passion principale sont le vitrail selon la méthode Tiffany. Je réalise des œuvres avec du verre aux couleurs variées que j'intègre parfois à mes peintures à l'huile ou que je décline sous forme de sculptures.\n\nJ'ai eu le plaisir d'exposer à Bandol à la galerie Ravaisou ainsi qu'à la galerie Avant-Gardistes, et je participe également à diverses expositions. Je suis aussi secrétaire et trésorière bénévole dans une association de peinture.",
+     "oeuvres": [
+      {
+       "id": "images/pierrette-pelagalli-f32-1.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pierrette-pelagalli-f32-2.jpg",
+       "titre": ""
+      },
+      {
+       "id": "images/pierrette-pelagalli-f32-3.jpg",
+       "titre": ""
+      }
+     ]
+    }
+   }
+  ]
  }
 ]
